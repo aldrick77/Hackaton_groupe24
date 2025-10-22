@@ -1,0 +1,2986 @@
+[
+  {
+    "file_name": "couvertures-vaccinales-des-adolescent-et-adultes-departement.csv",
+    "file_size_mb": 0.11,
+    "shape": [
+      1414,
+      17
+    ],
+    "columns": [
+      "Année",
+      "Département Code",
+      "Département",
+      "HPV filles 1 dose à 15 ans",
+      "HPV filles 2 doses à 16 ans",
+      "HPV garçons 1 dose à 15 ans",
+      "HPV garçons 2 doses à 16 ans",
+      "Méningocoque C 10-14 ans",
+      "Méningocoque C 15-19 ans",
+      "Méningocoque C 20-24 ans",
+      "Grippe moins de 65 ans à risque",
+      "Grippe 65 ans et plus",
+      "Grippe 65-74 ans",
+      "Grippe 75 ans et plus",
+      "Covid-19 65 ans et plus",
+      "Région",
+      "Région Code"
+    ],
+    "data_types": {
+      "Année": "int64",
+      "Département Code": "object",
+      "Département": "object",
+      "HPV filles 1 dose à 15 ans": "float64",
+      "HPV filles 2 doses à 16 ans": "float64",
+      "HPV garçons 1 dose à 15 ans": "float64",
+      "HPV garçons 2 doses à 16 ans": "float64",
+      "Méningocoque C 10-14 ans": "float64",
+      "Méningocoque C 15-19 ans": "float64",
+      "Méningocoque C 20-24 ans": "float64",
+      "Grippe moins de 65 ans à risque": "float64",
+      "Grippe 65 ans et plus": "float64",
+      "Grippe 65-74 ans": "float64",
+      "Grippe 75 ans et plus": "float64",
+      "Covid-19 65 ans et plus": "float64",
+      "Région": "object",
+      "Région Code": "int64"
+    },
+    "missing_values": {
+      "Année": 0,
+      "Département Code": 0,
+      "Département": 0,
+      "HPV filles 1 dose à 15 ans": 34,
+      "HPV filles 2 doses à 16 ans": 34,
+      "HPV garçons 1 dose à 15 ans": 1114,
+      "HPV garçons 2 doses à 16 ans": 1114,
+      "Méningocoque C 10-14 ans": 328,
+      "Méningocoque C 15-19 ans": 357,
+      "Méningocoque C 20-24 ans": 1318,
+      "Grippe moins de 65 ans à risque": 526,
+      "Grippe 65 ans et plus": 526,
+      "Grippe 65-74 ans": 1117,
+      "Grippe 75 ans et plus": 1117,
+      "Covid-19 65 ans et plus": 1313,
+      "Région": 0,
+      "Région Code": 0
+    },
+    "missing_percentage": {
+      "Année": 0.0,
+      "Département Code": 0.0,
+      "Département": 0.0,
+      "HPV filles 1 dose à 15 ans": 2.4,
+      "HPV filles 2 doses à 16 ans": 2.4,
+      "HPV garçons 1 dose à 15 ans": 78.78,
+      "HPV garçons 2 doses à 16 ans": 78.78,
+      "Méningocoque C 10-14 ans": 23.2,
+      "Méningocoque C 15-19 ans": 25.25,
+      "Méningocoque C 20-24 ans": 93.21,
+      "Grippe moins de 65 ans à risque": 37.2,
+      "Grippe 65 ans et plus": 37.2,
+      "Grippe 65-74 ans": 79.0,
+      "Grippe 75 ans et plus": 79.0,
+      "Covid-19 65 ans et plus": 92.86,
+      "Région": 0.0,
+      "Région Code": 0.0
+    },
+    "duplicate_rows": 0,
+    "basic_stats": {
+      "numeric": {
+        "Année": {
+          "count": 1414.0,
+          "mean": 2017.5,
+          "std": 4.0325550651983715,
+          "min": 2011.0,
+          "25%": 2014.0,
+          "50%": 2017.5,
+          "75%": 2021.0,
+          "max": 2024.0
+        },
+        "HPV filles 1 dose à 15 ans": {
+          "count": 1380.0,
+          "mean": 34.22898550724638,
+          "std": 15.098291941961246,
+          "min": 7.8,
+          "25%": 22.1,
+          "50%": 30.6,
+          "75%": 45.4,
+          "max": 74.8
+        },
+        "HPV filles 2 doses à 16 ans": {
+          "count": 1380.0,
+          "mean": 28.38521739130435,
+          "std": 12.939904003362274,
+          "min": 5.5,
+          "25%": 17.8,
+          "50%": 25.9,
+          "75%": 37.5,
+          "max": 64.0
+        },
+        "HPV garçons 1 dose à 15 ans": {
+          "count": 300.0,
+          "mean": 24.374333333333333,
+          "std": 12.02261697601909,
+          "min": 2.3,
+          "25%": 13.674999999999999,
+          "50%": 24.35,
+          "75%": 33.849999999999994,
+          "max": 53.4
+        },
+        "HPV garçons 2 doses à 16 ans": {
+          "count": 300.0,
+          "mean": 15.578333333333333,
+          "std": 8.216955544296523,
+          "min": 1.2,
+          "25%": 8.975,
+          "50%": 14.5,
+          "75%": 21.625,
+          "max": 37.1
+        },
+        "Méningocoque C 10-14 ans": {
+          "count": 1086.0,
+          "mean": 49.30267034990792,
+          "std": 18.142957711510146,
+          "min": 7.3,
+          "25%": 34.5,
+          "50%": 49.849999999999994,
+          "75%": 64.475,
+          "max": 84.2
+        },
+        "Méningocoque C 15-19 ans": {
+          "count": 1057.0,
+          "mean": 33.55875118259224,
+          "std": 13.418935257276496,
+          "min": 4.3,
+          "25%": 23.3,
+          "50%": 33.4,
+          "75%": 43.7,
+          "max": 68.6
+        },
+        "Méningocoque C 20-24 ans": {
+          "count": 96.0,
+          "mean": 32.290625,
+          "std": 8.823307389492541,
+          "min": 12.9,
+          "25%": 25.175,
+          "50%": 33.05,
+          "75%": 39.55,
+          "max": 54.0
+        },
+        "Grippe moins de 65 ans à risque": {
+          "count": 888.0,
+          "mean": 30.420157657657658,
+          "std": 6.331479411811752,
+          "min": 4.8,
+          "25%": 26.8,
+          "50%": 30.5,
+          "75%": 34.4,
+          "max": 47.8
+        },
+        "Grippe 65 ans et plus": {
+          "count": 888.0,
+          "mean": 52.675563063063066,
+          "std": 7.626957746228858,
+          "min": 11.2,
+          "25%": 50.0,
+          "50%": 53.1,
+          "75%": 57.1,
+          "max": 69.3
+        },
+        "Grippe 65-74 ans": {
+          "count": 297.0,
+          "mean": 46.737111301345855,
+          "std": 7.6959750441879295,
+          "min": 8.67968864737847,
+          "25%": 44.0,
+          "50%": 47.74789437278756,
+          "75%": 51.09672832832239,
+          "max": 60.16313527099826
+        },
+        "Grippe 75 ans et plus": {
+          "count": 297.0,
+          "mean": 60.173355123355186,
+          "std": 8.253066364260189,
+          "min": 14.1,
+          "25%": 58.84472269800957,
+          "50%": 61.47230485371089,
+          "75%": 63.9,
+          "max": 70.39091194330116
+        },
+        "Covid-19 65 ans et plus": {
+          "count": 101.0,
+          "mean": 28.144897199503266,
+          "std": 8.002107288348226,
+          "min": 0.8374802470207214,
+          "25%": 25.46624183654785,
+          "50%": 28.81072998046875,
+          "75%": 33.28987503051758,
+          "max": 41.09674453735352
+        },
+        "Région Code": {
+          "count": 1414.0,
+          "mean": 52.65346534653465,
+          "std": 28.20534597226717,
+          "min": 1.0,
+          "25%": 27.0,
+          "50%": 52.0,
+          "75%": 76.0,
+          "max": 94.0
+        }
+      },
+      "categorical": {
+        "Département Code": {
+          "unique_count": 110,
+          "sample_values": [
+            "1",
+            "4",
+            "10",
+            "13",
+            "14"
+          ]
+        },
+        "Département": {
+          "unique_count": 101,
+          "sample_values": [
+            "Ain",
+            "Alpes-de-Haute-Provence",
+            "Aube",
+            "Bouches-du-Rhône",
+            "Calvados"
+          ]
+        },
+        "Région": {
+          "unique_count": 18,
+          "sample_values": [
+            "Auvergne et Rhône-Alpes",
+            "Provence-Alpes-Côte d'Azur",
+            "Grand Est",
+            "Normandie",
+            "Nouvelle Aquitaine"
+          ]
+        }
+      }
+    },
+    "potential_date_columns": [],
+    "potential_geo_columns": [],
+    "sample_data": [
+      {
+        "Année": 2011,
+        "Département Code": "1",
+        "Département": "Ain",
+        "HPV filles 1 dose à 15 ans": 28.0,
+        "HPV filles 2 doses à 16 ans": 26.8,
+        "HPV garçons 1 dose à 15 ans": NaN,
+        "HPV garçons 2 doses à 16 ans": NaN,
+        "Méningocoque C 10-14 ans": NaN,
+        "Méningocoque C 15-19 ans": NaN,
+        "Méningocoque C 20-24 ans": NaN,
+        "Grippe moins de 65 ans à risque": NaN,
+        "Grippe 65 ans et plus": NaN,
+        "Grippe 65-74 ans": NaN,
+        "Grippe 75 ans et plus": NaN,
+        "Covid-19 65 ans et plus": NaN,
+        "Région": "Auvergne et Rhône-Alpes",
+        "Région Code": 84
+      },
+      {
+        "Année": 2011,
+        "Département Code": "4",
+        "Département": "Alpes-de-Haute-Provence",
+        "HPV filles 1 dose à 15 ans": 24.6,
+        "HPV filles 2 doses à 16 ans": 18.0,
+        "HPV garçons 1 dose à 15 ans": NaN,
+        "HPV garçons 2 doses à 16 ans": NaN,
+        "Méningocoque C 10-14 ans": NaN,
+        "Méningocoque C 15-19 ans": NaN,
+        "Méningocoque C 20-24 ans": NaN,
+        "Grippe moins de 65 ans à risque": NaN,
+        "Grippe 65 ans et plus": NaN,
+        "Grippe 65-74 ans": NaN,
+        "Grippe 75 ans et plus": NaN,
+        "Covid-19 65 ans et plus": NaN,
+        "Région": "Provence-Alpes-Côte d'Azur",
+        "Région Code": 93
+      },
+      {
+        "Année": 2011,
+        "Département Code": "10",
+        "Département": "Aube",
+        "HPV filles 1 dose à 15 ans": 35.5,
+        "HPV filles 2 doses à 16 ans": 27.0,
+        "HPV garçons 1 dose à 15 ans": NaN,
+        "HPV garçons 2 doses à 16 ans": NaN,
+        "Méningocoque C 10-14 ans": NaN,
+        "Méningocoque C 15-19 ans": NaN,
+        "Méningocoque C 20-24 ans": NaN,
+        "Grippe moins de 65 ans à risque": NaN,
+        "Grippe 65 ans et plus": NaN,
+        "Grippe 65-74 ans": NaN,
+        "Grippe 75 ans et plus": NaN,
+        "Covid-19 65 ans et plus": NaN,
+        "Région": "Grand Est",
+        "Région Code": 44
+      }
+    ]
+  },
+  {
+    "file_name": "couvertures-vaccinales-des-adolescents-et-adultes-depuis-2011-france.csv",
+    "file_size_mb": 0.0,
+    "shape": [
+      14,
+      17
+    ],
+    "columns": [
+      "Année",
+      "HPV filles 1 dose à 15 ans",
+      "HPV filles 2 doses à 16 ans",
+      "HPV garçons 1 dose à 15 ans",
+      "HPV garçons 2 doses à 16 ans",
+      "Méningocoque C 10-14 ans",
+      "Méningocoque C 15-19 ans",
+      "Méningocoque C 20-24 ans",
+      "Grippe moins de 65 ans à risque",
+      "Grippe 65 ans et plus",
+      "Grippe 65-74 ans",
+      "Grippe 75 ans et plus",
+      "Covid-19 65 ans et plus",
+      "Grippe résidents en Ehpad",
+      "Grippe professionnels en Ehpad",
+      "Covid-19 résidents en Ehpad",
+      "Covid-19 professionnels en Ehpad"
+    ],
+    "data_types": {
+      "Année": "int64",
+      "HPV filles 1 dose à 15 ans": "float64",
+      "HPV filles 2 doses à 16 ans": "float64",
+      "HPV garçons 1 dose à 15 ans": "float64",
+      "HPV garçons 2 doses à 16 ans": "float64",
+      "Méningocoque C 10-14 ans": "float64",
+      "Méningocoque C 15-19 ans": "float64",
+      "Méningocoque C 20-24 ans": "float64",
+      "Grippe moins de 65 ans à risque": "float64",
+      "Grippe 65 ans et plus": "float64",
+      "Grippe 65-74 ans": "float64",
+      "Grippe 75 ans et plus": "float64",
+      "Covid-19 65 ans et plus": "float64",
+      "Grippe résidents en Ehpad": "float64",
+      "Grippe professionnels en Ehpad": "float64",
+      "Covid-19 résidents en Ehpad": "float64",
+      "Covid-19 professionnels en Ehpad": "float64"
+    },
+    "missing_values": {
+      "Année": 0,
+      "HPV filles 1 dose à 15 ans": 0,
+      "HPV filles 2 doses à 16 ans": 0,
+      "HPV garçons 1 dose à 15 ans": 11,
+      "HPV garçons 2 doses à 16 ans": 11,
+      "Méningocoque C 10-14 ans": 3,
+      "Méningocoque C 15-19 ans": 3,
+      "Méningocoque C 20-24 ans": 13,
+      "Grippe moins de 65 ans à risque": 5,
+      "Grippe 65 ans et plus": 5,
+      "Grippe 65-74 ans": 11,
+      "Grippe 75 ans et plus": 11,
+      "Covid-19 65 ans et plus": 13,
+      "Grippe résidents en Ehpad": 14,
+      "Grippe professionnels en Ehpad": 14,
+      "Covid-19 résidents en Ehpad": 14,
+      "Covid-19 professionnels en Ehpad": 14
+    },
+    "missing_percentage": {
+      "Année": 0.0,
+      "HPV filles 1 dose à 15 ans": 0.0,
+      "HPV filles 2 doses à 16 ans": 0.0,
+      "HPV garçons 1 dose à 15 ans": 78.57,
+      "HPV garçons 2 doses à 16 ans": 78.57,
+      "Méningocoque C 10-14 ans": 21.43,
+      "Méningocoque C 15-19 ans": 21.43,
+      "Méningocoque C 20-24 ans": 92.86,
+      "Grippe moins de 65 ans à risque": 35.71,
+      "Grippe 65 ans et plus": 35.71,
+      "Grippe 65-74 ans": 78.57,
+      "Grippe 75 ans et plus": 78.57,
+      "Covid-19 65 ans et plus": 92.86,
+      "Grippe résidents en Ehpad": 100.0,
+      "Grippe professionnels en Ehpad": 100.0,
+      "Covid-19 résidents en Ehpad": 100.0,
+      "Covid-19 professionnels en Ehpad": 100.0
+    },
+    "duplicate_rows": 0,
+    "basic_stats": {
+      "numeric": {
+        "Année": {
+          "count": 14.0,
+          "mean": 2017.5,
+          "std": 4.183300132670378,
+          "min": 2011.0,
+          "25%": 2014.25,
+          "50%": 2017.5,
+          "75%": 2020.75,
+          "max": 2024.0
+        },
+        "HPV filles 1 dose à 15 ans": {
+          "count": 14.0,
+          "mean": 33.55,
+          "std": 13.467610718369405,
+          "min": 19.4,
+          "25%": 21.575,
+          "50%": 28.9,
+          "75%": 44.525,
+          "max": 58.4
+        },
+        "HPV filles 2 doses à 16 ans": {
+          "count": 14.0,
+          "mean": 27.88571428571428,
+          "std": 11.217078815041694,
+          "min": 13.2,
+          "25%": 19.975,
+          "50%": 24.5,
+          "75%": 36.225,
+          "max": 48.0
+        },
+        "HPV garçons 1 dose à 15 ans": {
+          "count": 3.0,
+          "mean": 25.2,
+          "std": 12.065239326262866,
+          "min": 12.8,
+          "25%": 19.35,
+          "50%": 25.9,
+          "75%": 31.4,
+          "max": 36.9
+        },
+        "HPV garçons 2 doses à 16 ans": {
+          "count": 3.0,
+          "mean": 16.266666666666666,
+          "std": 8.010201828501785,
+          "min": 8.5,
+          "25%": 12.15,
+          "50%": 15.8,
+          "75%": 20.15,
+          "max": 24.5
+        },
+        "Méningocoque C 10-14 ans": {
+          "count": 11.0,
+          "mean": 51.627272727272725,
+          "std": 16.552225887118077,
+          "min": 28.7,
+          "25%": 37.2,
+          "50%": 52.9,
+          "75%": 65.75,
+          "max": 73.6
+        },
+        "Méningocoque C 15-19 ans": {
+          "count": 11.0,
+          "mean": 35.18181818181818,
+          "std": 10.71893821064551,
+          "min": 20.5,
+          "25%": 26.75,
+          "50%": 34.8,
+          "75%": 42.2,
+          "max": 53.6
+        },
+        "Méningocoque C 20-24 ans": {
+          "count": 1.0,
+          "mean": 33.6,
+          "std": NaN,
+          "min": 33.6,
+          "25%": 33.6,
+          "50%": 33.6,
+          "75%": 33.6,
+          "max": 33.6
+        },
+        "Grippe moins de 65 ans à risque": {
+          "count": 9.0,
+          "mean": 30.34444444444444,
+          "std": 4.234711061899948,
+          "min": 25.3,
+          "25%": 28.7,
+          "50%": 29.2,
+          "75%": 31.6,
+          "max": 38.7
+        },
+        "Grippe 65 ans et plus": {
+          "count": 9.0,
+          "mean": 53.7,
+          "std": 3.432564638866979,
+          "min": 49.7,
+          "25%": 51.0,
+          "50%": 53.7,
+          "75%": 56.2,
+          "max": 59.9
+        },
+        "Grippe 65-74 ans": {
+          "count": 3.0,
+          "mean": 48.0,
+          "std": 2.3388031127053,
+          "min": 46.6,
+          "25%": 46.650000000000006,
+          "50%": 46.7,
+          "75%": 48.7,
+          "max": 50.7
+        },
+        "Grippe 75 ans et plus": {
+          "count": 3.0,
+          "mean": 61.6,
+          "std": 0.7937253933193763,
+          "min": 60.7,
+          "25%": 61.3,
+          "50%": 61.9,
+          "75%": 62.05,
+          "max": 62.2
+        },
+        "Covid-19 65 ans et plus": {
+          "count": 1.0,
+          "mean": 30.2,
+          "std": NaN,
+          "min": 30.2,
+          "25%": 30.2,
+          "50%": 30.2,
+          "75%": 30.2,
+          "max": 30.2
+        },
+        "Grippe résidents en Ehpad": {
+          "count": 0.0,
+          "mean": NaN,
+          "std": NaN,
+          "min": NaN,
+          "25%": NaN,
+          "50%": NaN,
+          "75%": NaN,
+          "max": NaN
+        },
+        "Grippe professionnels en Ehpad": {
+          "count": 0.0,
+          "mean": NaN,
+          "std": NaN,
+          "min": NaN,
+          "25%": NaN,
+          "50%": NaN,
+          "75%": NaN,
+          "max": NaN
+        },
+        "Covid-19 résidents en Ehpad": {
+          "count": 0.0,
+          "mean": NaN,
+          "std": NaN,
+          "min": NaN,
+          "25%": NaN,
+          "50%": NaN,
+          "75%": NaN,
+          "max": NaN
+        },
+        "Covid-19 professionnels en Ehpad": {
+          "count": 0.0,
+          "mean": NaN,
+          "std": NaN,
+          "min": NaN,
+          "25%": NaN,
+          "50%": NaN,
+          "75%": NaN,
+          "max": NaN
+        }
+      }
+    },
+    "potential_date_columns": [],
+    "potential_geo_columns": [],
+    "sample_data": [
+      {
+        "Année": 2012,
+        "HPV filles 1 dose à 15 ans": 20.9,
+        "HPV filles 2 doses à 16 ans": 22.4,
+        "HPV garçons 1 dose à 15 ans": NaN,
+        "HPV garçons 2 doses à 16 ans": NaN,
+        "Méningocoque C 10-14 ans": NaN,
+        "Méningocoque C 15-19 ans": NaN,
+        "Méningocoque C 20-24 ans": NaN,
+        "Grippe moins de 65 ans à risque": NaN,
+        "Grippe 65 ans et plus": NaN,
+        "Grippe 65-74 ans": NaN,
+        "Grippe 75 ans et plus": NaN,
+        "Covid-19 65 ans et plus": NaN,
+        "Grippe résidents en Ehpad": NaN,
+        "Grippe professionnels en Ehpad": NaN,
+        "Covid-19 résidents en Ehpad": NaN,
+        "Covid-19 professionnels en Ehpad": NaN
+      },
+      {
+        "Année": 2013,
+        "HPV filles 1 dose à 15 ans": 19.8,
+        "HPV filles 2 doses à 16 ans": 17.0,
+        "HPV garçons 1 dose à 15 ans": NaN,
+        "HPV garçons 2 doses à 16 ans": NaN,
+        "Méningocoque C 10-14 ans": NaN,
+        "Méningocoque C 15-19 ans": NaN,
+        "Méningocoque C 20-24 ans": NaN,
+        "Grippe moins de 65 ans à risque": NaN,
+        "Grippe 65 ans et plus": NaN,
+        "Grippe 65-74 ans": NaN,
+        "Grippe 75 ans et plus": NaN,
+        "Covid-19 65 ans et plus": NaN,
+        "Grippe résidents en Ehpad": NaN,
+        "Grippe professionnels en Ehpad": NaN,
+        "Covid-19 résidents en Ehpad": NaN,
+        "Covid-19 professionnels en Ehpad": NaN
+      },
+      {
+        "Année": 2015,
+        "HPV filles 1 dose à 15 ans": 20.6,
+        "HPV filles 2 doses à 16 ans": 13.2,
+        "HPV garçons 1 dose à 15 ans": NaN,
+        "HPV garçons 2 doses à 16 ans": NaN,
+        "Méningocoque C 10-14 ans": 31.4,
+        "Méningocoque C 15-19 ans": 22.5,
+        "Méningocoque C 20-24 ans": NaN,
+        "Grippe moins de 65 ans à risque": NaN,
+        "Grippe 65 ans et plus": NaN,
+        "Grippe 65-74 ans": NaN,
+        "Grippe 75 ans et plus": NaN,
+        "Covid-19 65 ans et plus": NaN,
+        "Grippe résidents en Ehpad": NaN,
+        "Grippe professionnels en Ehpad": NaN,
+        "Covid-19 résidents en Ehpad": NaN,
+        "Covid-19 professionnels en Ehpad": NaN
+      }
+    ]
+  },
+  {
+    "file_name": "couvertures-vaccinales-des-adolescents-et-adultes-depuis-2011-region.csv",
+    "file_size_mb": 0.01,
+    "shape": [
+      238,
+      19
+    ],
+    "columns": [
+      "Année",
+      "Région Code",
+      "Région",
+      "HPV filles 1 dose à 15 ans",
+      "HPV filles 2 doses à 16 ans",
+      "HPV garçons 1 dose à 15 ans",
+      "HPV garçons 2 doses à 16 ans",
+      "Méningocoque C 10-14 ans",
+      "Méningocoque C 15-19 ans",
+      "Méningocoque C 20-24 ans",
+      "Grippe moins de 65 ans à risque",
+      "Grippe 65 ans et plus",
+      "Grippe 65-74 ans",
+      "Grippe 75 ans et plus",
+      "Covid-19 65 ans et plus",
+      "Grippe résidents en Ehpad",
+      "Grippe professionnels en Ehpad",
+      "Covid-19 résidents en Ehpad",
+      "Covid-19 professionnels en Ehpad"
+    ],
+    "data_types": {
+      "Année": "int64",
+      "Région Code": "int64",
+      "Région": "object",
+      "HPV filles 1 dose à 15 ans": "float64",
+      "HPV filles 2 doses à 16 ans": "float64",
+      "HPV garçons 1 dose à 15 ans": "float64",
+      "HPV garçons 2 doses à 16 ans": "float64",
+      "Méningocoque C 10-14 ans": "float64",
+      "Méningocoque C 15-19 ans": "float64",
+      "Méningocoque C 20-24 ans": "float64",
+      "Grippe moins de 65 ans à risque": "float64",
+      "Grippe 65 ans et plus": "float64",
+      "Grippe 65-74 ans": "float64",
+      "Grippe 75 ans et plus": "float64",
+      "Covid-19 65 ans et plus": "float64",
+      "Grippe résidents en Ehpad": "float64",
+      "Grippe professionnels en Ehpad": "float64",
+      "Covid-19 résidents en Ehpad": "float64",
+      "Covid-19 professionnels en Ehpad": "float64"
+    },
+    "missing_values": {
+      "Année": 0,
+      "Région Code": 0,
+      "Région": 0,
+      "HPV filles 1 dose à 15 ans": 20,
+      "HPV filles 2 doses à 16 ans": 20,
+      "HPV garçons 1 dose à 15 ans": 187,
+      "HPV garçons 2 doses à 16 ans": 187,
+      "Méningocoque C 10-14 ans": 59,
+      "Méningocoque C 15-19 ans": 59,
+      "Méningocoque C 20-24 ans": 221,
+      "Grippe moins de 65 ans à risque": 97,
+      "Grippe 65 ans et plus": 97,
+      "Grippe 65-74 ans": 190,
+      "Grippe 75 ans et plus": 190,
+      "Covid-19 65 ans et plus": 221,
+      "Grippe résidents en Ehpad": 238,
+      "Grippe professionnels en Ehpad": 238,
+      "Covid-19 résidents en Ehpad": 238,
+      "Covid-19 professionnels en Ehpad": 238
+    },
+    "missing_percentage": {
+      "Année": 0.0,
+      "Région Code": 0.0,
+      "Région": 0.0,
+      "HPV filles 1 dose à 15 ans": 8.4,
+      "HPV filles 2 doses à 16 ans": 8.4,
+      "HPV garçons 1 dose à 15 ans": 78.57,
+      "HPV garçons 2 doses à 16 ans": 78.57,
+      "Méningocoque C 10-14 ans": 24.79,
+      "Méningocoque C 15-19 ans": 24.79,
+      "Méningocoque C 20-24 ans": 92.86,
+      "Grippe moins de 65 ans à risque": 40.76,
+      "Grippe 65 ans et plus": 40.76,
+      "Grippe 65-74 ans": 79.83,
+      "Grippe 75 ans et plus": 79.83,
+      "Covid-19 65 ans et plus": 92.86,
+      "Grippe résidents en Ehpad": 100.0,
+      "Grippe professionnels en Ehpad": 100.0,
+      "Covid-19 résidents en Ehpad": 100.0,
+      "Covid-19 professionnels en Ehpad": 100.0
+    },
+    "duplicate_rows": 0,
+    "basic_stats": {
+      "numeric": {
+        "Année": {
+          "count": 238.0,
+          "mean": 2017.5,
+          "std": 4.039624413338928,
+          "min": 2011.0,
+          "25%": 2014.0,
+          "50%": 2017.5,
+          "75%": 2021.0,
+          "max": 2024.0
+        },
+        "Région Code": {
+          "count": 238.0,
+          "mean": 41.35294117647059,
+          "std": 32.229029615592985,
+          "min": 1.0,
+          "25%": 11.0,
+          "50%": 32.0,
+          "75%": 75.0,
+          "max": 94.0
+        },
+        "HPV filles 1 dose à 15 ans": {
+          "count": 218.0,
+          "mean": 32.764678899082575,
+          "std": 14.846811947742399,
+          "min": 10.4,
+          "25%": 21.525,
+          "50%": 27.8,
+          "75%": 43.075,
+          "max": 72.7
+        },
+        "HPV filles 2 doses à 16 ans": {
+          "count": 218.0,
+          "mean": 26.758256880733946,
+          "std": 12.992722198494684,
+          "min": 6.3,
+          "25%": 16.6,
+          "50%": 23.75,
+          "75%": 35.4,
+          "max": 61.5
+        },
+        "HPV garçons 1 dose à 15 ans": {
+          "count": 51.0,
+          "mean": 21.7078431372549,
+          "std": 13.227590001769103,
+          "min": 2.3,
+          "25%": 11.7,
+          "50%": 17.7,
+          "75%": 33.15,
+          "max": 50.0
+        },
+        "HPV garçons 2 doses à 16 ans": {
+          "count": 51.0,
+          "mean": 13.63137254901961,
+          "std": 9.241958454701653,
+          "min": 1.2,
+          "25%": 6.25,
+          "50%": 11.5,
+          "75%": 20.6,
+          "max": 34.8
+        },
+        "Méningocoque C 10-14 ans": {
+          "count": 179.0,
+          "mean": 50.91452513966481,
+          "std": 17.452227286889226,
+          "min": 13.9,
+          "25%": 36.3,
+          "50%": 51.2,
+          "75%": 66.4,
+          "max": 81.8
+        },
+        "Méningocoque C 15-19 ans": {
+          "count": 179.0,
+          "mean": 34.51508379888268,
+          "std": 12.953297544186158,
+          "min": 7.0,
+          "25%": 24.65,
+          "50%": 34.0,
+          "75%": 44.3,
+          "max": 63.8
+        },
+        "Méningocoque C 20-24 ans": {
+          "count": 17.0,
+          "mean": 32.6235294117647,
+          "std": 8.47411716727506,
+          "min": 18.3,
+          "25%": 24.6,
+          "50%": 34.5,
+          "75%": 38.9,
+          "max": 45.0
+        },
+        "Grippe moins de 65 ans à risque": {
+          "count": 141.0,
+          "mean": 27.24326241134752,
+          "std": 9.3201571489245,
+          "min": 4.8,
+          "25%": 24.0,
+          "50%": 29.5,
+          "75%": 33.3,
+          "max": 44.1
+        },
+        "Grippe 65 ans et plus": {
+          "count": 141.0,
+          "mean": 47.76382978723404,
+          "std": 14.629457936426688,
+          "min": 11.2,
+          "25%": 48.5,
+          "50%": 52.9,
+          "75%": 56.2,
+          "max": 65.5
+        },
+        "Grippe 65-74 ans": {
+          "count": 48.0,
+          "mean": 41.63333333333333,
+          "std": 14.877761976132017,
+          "min": 8.7,
+          "25%": 40.975,
+          "50%": 46.55,
+          "75%": 51.075,
+          "max": 56.3
+        },
+        "Grippe 75 ans et plus": {
+          "count": 48.0,
+          "mean": 53.76249999999999,
+          "std": 17.6592887377551,
+          "min": 14.1,
+          "25%": 57.3,
+          "50%": 61.4,
+          "75%": 63.8,
+          "max": 67.5
+        },
+        "Covid-19 65 ans et plus": {
+          "count": 17.0,
+          "mean": 23.56470588235294,
+          "std": 13.40899610226613,
+          "min": 1.9,
+          "25%": 13.5,
+          "50%": 29.5,
+          "75%": 32.5,
+          "max": 37.4
+        },
+        "Grippe résidents en Ehpad": {
+          "count": 0.0,
+          "mean": NaN,
+          "std": NaN,
+          "min": NaN,
+          "25%": NaN,
+          "50%": NaN,
+          "75%": NaN,
+          "max": NaN
+        },
+        "Grippe professionnels en Ehpad": {
+          "count": 0.0,
+          "mean": NaN,
+          "std": NaN,
+          "min": NaN,
+          "25%": NaN,
+          "50%": NaN,
+          "75%": NaN,
+          "max": NaN
+        },
+        "Covid-19 résidents en Ehpad": {
+          "count": 0.0,
+          "mean": NaN,
+          "std": NaN,
+          "min": NaN,
+          "25%": NaN,
+          "50%": NaN,
+          "75%": NaN,
+          "max": NaN
+        },
+        "Covid-19 professionnels en Ehpad": {
+          "count": 0.0,
+          "mean": NaN,
+          "std": NaN,
+          "min": NaN,
+          "25%": NaN,
+          "50%": NaN,
+          "75%": NaN,
+          "max": NaN
+        }
+      },
+      "categorical": {
+        "Région": {
+          "unique_count": 17,
+          "sample_values": [
+            "Centre-Val de Loire",
+            "Grand Est",
+            "Hauts-de-France",
+            "Île-de-France",
+            "Normandie"
+          ]
+        }
+      }
+    },
+    "potential_date_columns": [],
+    "potential_geo_columns": [],
+    "sample_data": [
+      {
+        "Année": 2011,
+        "Région Code": 24,
+        "Région": "Centre-Val de Loire",
+        "HPV filles 1 dose à 15 ans": 32.0,
+        "HPV filles 2 doses à 16 ans": 28.6,
+        "HPV garçons 1 dose à 15 ans": NaN,
+        "HPV garçons 2 doses à 16 ans": NaN,
+        "Méningocoque C 10-14 ans": NaN,
+        "Méningocoque C 15-19 ans": NaN,
+        "Méningocoque C 20-24 ans": NaN,
+        "Grippe moins de 65 ans à risque": NaN,
+        "Grippe 65 ans et plus": NaN,
+        "Grippe 65-74 ans": NaN,
+        "Grippe 75 ans et plus": NaN,
+        "Covid-19 65 ans et plus": NaN,
+        "Grippe résidents en Ehpad": NaN,
+        "Grippe professionnels en Ehpad": NaN,
+        "Covid-19 résidents en Ehpad": NaN,
+        "Covid-19 professionnels en Ehpad": NaN
+      },
+      {
+        "Année": 2011,
+        "Région Code": 44,
+        "Région": "Grand Est",
+        "HPV filles 1 dose à 15 ans": 35.6,
+        "HPV filles 2 doses à 16 ans": 30.0,
+        "HPV garçons 1 dose à 15 ans": NaN,
+        "HPV garçons 2 doses à 16 ans": NaN,
+        "Méningocoque C 10-14 ans": NaN,
+        "Méningocoque C 15-19 ans": NaN,
+        "Méningocoque C 20-24 ans": NaN,
+        "Grippe moins de 65 ans à risque": NaN,
+        "Grippe 65 ans et plus": NaN,
+        "Grippe 65-74 ans": NaN,
+        "Grippe 75 ans et plus": NaN,
+        "Covid-19 65 ans et plus": NaN,
+        "Grippe résidents en Ehpad": NaN,
+        "Grippe professionnels en Ehpad": NaN,
+        "Covid-19 résidents en Ehpad": NaN,
+        "Covid-19 professionnels en Ehpad": NaN
+      },
+      {
+        "Année": 2011,
+        "Région Code": 32,
+        "Région": "Hauts-de-France",
+        "HPV filles 1 dose à 15 ans": 38.7,
+        "HPV filles 2 doses à 16 ans": 35.2,
+        "HPV garçons 1 dose à 15 ans": NaN,
+        "HPV garçons 2 doses à 16 ans": NaN,
+        "Méningocoque C 10-14 ans": NaN,
+        "Méningocoque C 15-19 ans": NaN,
+        "Méningocoque C 20-24 ans": NaN,
+        "Grippe moins de 65 ans à risque": NaN,
+        "Grippe 65 ans et plus": NaN,
+        "Grippe 65-74 ans": NaN,
+        "Grippe 75 ans et plus": NaN,
+        "Covid-19 65 ans et plus": NaN,
+        "Grippe résidents en Ehpad": NaN,
+        "Grippe professionnels en Ehpad": NaN,
+        "Covid-19 résidents en Ehpad": NaN,
+        "Covid-19 professionnels en Ehpad": NaN
+      }
+    ]
+  },
+  {
+    "file_name": "campagne-2021.csv",
+    "file_size_mb": 0.0,
+    "shape": [
+      5,
+      5
+    ],
+    "columns": [
+      "campagne",
+      "date",
+      "variable",
+      "valeur",
+      "cible"
+    ],
+    "data_types": {
+      "campagne": "object",
+      "date": "object",
+      "variable": "object",
+      "valeur": "int64",
+      "cible": "int64"
+    },
+    "missing_values": {
+      "campagne": 0,
+      "date": 0,
+      "variable": 0,
+      "valeur": 0,
+      "cible": 0
+    },
+    "missing_percentage": {
+      "campagne": 0.0,
+      "date": 0.0,
+      "variable": 0.0,
+      "valeur": 0.0,
+      "cible": 0.0
+    },
+    "duplicate_rows": 0,
+    "basic_stats": {
+      "numeric": {
+        "valeur": {
+          "count": 5.0,
+          "mean": 3138471.4,
+          "std": 4892681.380080334,
+          "min": 78.0,
+          "25%": 16356.0,
+          "50%": 21078.0,
+          "75%": 4475890.0,
+          "max": 11178955.0
+        },
+        "cible": {
+          "count": 5.0,
+          "mean": 3155172.4,
+          "std": 5167803.289436267,
+          "min": 74.0,
+          "25%": 15528.0,
+          "50%": 21241.0,
+          "75%": 3823445.0,
+          "max": 11915574.0
+        }
+      },
+      "categorical": {
+        "campagne": {
+          "unique_count": 1,
+          "sample_values": [
+            "2021-2022"
+          ]
+        },
+        "date": {
+          "unique_count": 1,
+          "sample_values": [
+            "2022-02-28"
+          ]
+        },
+        "variable": {
+          "unique_count": 5,
+          "sample_values": [
+            "ACTE(VGP)",
+            "DOSES(J07E1)",
+            "UNIVERS",
+            "PHARMACIES",
+            "POURCENTAGE"
+          ]
+        }
+      }
+    },
+    "date_time_range": {
+      "min": "2022-02-28",
+      "max": "2022-02-28"
+    },
+    "potential_date_columns": [
+      "date"
+    ],
+    "potential_geo_columns": [],
+    "sample_data": [
+      {
+        "campagne": "2021-2022",
+        "date": "2022-02-28",
+        "variable": "ACTE(VGP)",
+        "valeur": 4475890,
+        "cible": 3823445
+      },
+      {
+        "campagne": "2021-2022",
+        "date": "2022-02-28",
+        "variable": "DOSES(J07E1)",
+        "valeur": 11178955,
+        "cible": 11915574
+      },
+      {
+        "campagne": "2021-2022",
+        "date": "2022-02-28",
+        "variable": "UNIVERS",
+        "valeur": 21078,
+        "cible": 21241
+      }
+    ]
+  },
+  {
+    "file_name": "couverture-2021.csv",
+    "file_size_mb": 0.0,
+    "shape": [
+      52,
+      5
+    ],
+    "columns": [
+      "region",
+      "code",
+      "variable",
+      "groupe",
+      "valeur"
+    ],
+    "data_types": {
+      "region": "object",
+      "code": "int64",
+      "variable": "object",
+      "groupe": "object",
+      "valeur": "int64"
+    },
+    "missing_values": {
+      "region": 0,
+      "code": 0,
+      "variable": 0,
+      "groupe": 0,
+      "valeur": 0
+    },
+    "missing_percentage": {
+      "region": 0.0,
+      "code": 0.0,
+      "variable": 0.0,
+      "groupe": 0.0,
+      "valeur": 0.0
+    },
+    "duplicate_rows": 0,
+    "basic_stats": {
+      "numeric": {
+        "code": {
+          "count": 52.0,
+          "mean": 53.30769230769231,
+          "std": 27.557809797671613,
+          "min": 11.0,
+          "25%": 28.0,
+          "50%": 52.0,
+          "75%": 76.0,
+          "max": 94.0
+        },
+        "valeur": {
+          "count": 52.0,
+          "mean": 2239.5576923076924,
+          "std": 2313.1527963693693,
+          "min": 79.0,
+          "25%": 398.5,
+          "50%": 778.0,
+          "75%": 3535.75,
+          "max": 6270.0
+        }
+      },
+      "categorical": {
+        "region": {
+          "unique_count": 13,
+          "sample_values": [
+            "11 - ILE-DE-France",
+            "24 - CENTRE-VAL-DE-LOIRE",
+            "27 - BOURGOGNE-FRANCHE-COMTE",
+            "28 - NORMANDIE",
+            "32 - HAUTS-DE-France"
+          ]
+        },
+        "variable": {
+          "unique_count": 2,
+          "sample_values": [
+            "ACTE(VGP)",
+            "DOSES(J07E1)"
+          ]
+        },
+        "groupe": {
+          "unique_count": 2,
+          "sample_values": [
+            "moins de 65 ans",
+            "65 ans et plus"
+          ]
+        }
+      }
+    },
+    "potential_date_columns": [],
+    "potential_geo_columns": [
+      "region"
+    ],
+    "sample_data": [
+      {
+        "region": "11 - ILE-DE-France",
+        "code": 11,
+        "variable": "ACTE(VGP)",
+        "groupe": "moins de 65 ans",
+        "valeur": 204
+      },
+      {
+        "region": "11 - ILE-DE-France",
+        "code": 11,
+        "variable": "DOSES(J07E1)",
+        "groupe": "moins de 65 ans",
+        "valeur": 458
+      },
+      {
+        "region": "24 - CENTRE-VAL-DE-LOIRE",
+        "code": 24,
+        "variable": "ACTE(VGP)",
+        "groupe": "moins de 65 ans",
+        "valeur": 214
+      }
+    ]
+  },
+  {
+    "file_name": "doses-actes-2021.csv",
+    "file_size_mb": 0.06,
+    "shape": [
+      1076,
+      6
+    ],
+    "columns": [
+      "campagne",
+      "date",
+      "jour",
+      "variable",
+      "groupe",
+      "valeur"
+    ],
+    "data_types": {
+      "campagne": "object",
+      "date": "object",
+      "jour": "int64",
+      "variable": "object",
+      "groupe": "object",
+      "valeur": "int64"
+    },
+    "missing_values": {
+      "campagne": 0,
+      "date": 0,
+      "jour": 0,
+      "variable": 0,
+      "groupe": 0,
+      "valeur": 0
+    },
+    "missing_percentage": {
+      "campagne": 0.0,
+      "date": 0.0,
+      "jour": 0.0,
+      "variable": 0.0,
+      "groupe": 0.0,
+      "valeur": 0.0
+    },
+    "duplicate_rows": 0,
+    "basic_stats": {
+      "numeric": {
+        "jour": {
+          "count": 1076.0,
+          "mean": 67.82527881040892,
+          "std": 38.973946603797785,
+          "min": 1.0,
+          "25%": 34.0,
+          "50%": 68.0,
+          "75%": 101.0,
+          "max": 139.0
+        },
+        "valeur": {
+          "count": 1076.0,
+          "mean": 29182.257434944237,
+          "std": 88652.89405152739,
+          "min": 4.0,
+          "25%": 517.0,
+          "50%": 3495.0,
+          "75%": 21995.25,
+          "max": 1685461.0
+        }
+      },
+      "categorical": {
+        "campagne": {
+          "unique_count": 2,
+          "sample_values": [
+            "2020-2021",
+            "2021-2022"
+          ]
+        },
+        "date": {
+          "unique_count": 269,
+          "sample_values": [
+            "2020-10-13",
+            "2020-10-14",
+            "2020-10-15",
+            "2020-10-16",
+            "2020-10-17"
+          ]
+        },
+        "variable": {
+          "unique_count": 2,
+          "sample_values": [
+            "ACTE(VGP)",
+            "DOSES(J07E1)"
+          ]
+        },
+        "groupe": {
+          "unique_count": 2,
+          "sample_values": [
+            "65 ans et plus",
+            "moins de 65 ans"
+          ]
+        }
+      }
+    },
+    "date_time_range": {
+      "min": "2020-10-13",
+      "max": "2022-02-28"
+    },
+    "jour_time_range": {
+      "min": "1970-01-01",
+      "max": "1970-01-01"
+    },
+    "potential_date_columns": [
+      "date",
+      "jour"
+    ],
+    "potential_geo_columns": [],
+    "sample_data": [
+      {
+        "campagne": "2020-2021",
+        "date": "2020-10-13",
+        "jour": 1,
+        "variable": "ACTE(VGP)",
+        "groupe": "65 ans et plus",
+        "valeur": 296119
+      },
+      {
+        "campagne": "2020-2021",
+        "date": "2020-10-13",
+        "jour": 1,
+        "variable": "DOSES(J07E1)",
+        "groupe": "65 ans et plus",
+        "valeur": 1685461
+      },
+      {
+        "campagne": "2020-2021",
+        "date": "2020-10-13",
+        "jour": 1,
+        "variable": "ACTE(VGP)",
+        "groupe": "moins de 65 ans",
+        "valeur": 75969
+      }
+    ]
+  },
+  {
+    "file_name": "campagne-2022.csv",
+    "file_size_mb": 0.0,
+    "shape": [
+      5,
+      5
+    ],
+    "columns": [
+      "campagne",
+      "date",
+      "variable",
+      "valeur",
+      "cible"
+    ],
+    "data_types": {
+      "campagne": "object",
+      "date": "object",
+      "variable": "object",
+      "valeur": "int64",
+      "cible": "int64"
+    },
+    "missing_values": {
+      "campagne": 0,
+      "date": 0,
+      "variable": 0,
+      "valeur": 0,
+      "cible": 0
+    },
+    "missing_percentage": {
+      "campagne": 0.0,
+      "date": 0.0,
+      "variable": 0.0,
+      "valeur": 0.0,
+      "cible": 0.0
+    },
+    "duplicate_rows": 0,
+    "basic_stats": {
+      "numeric": {
+        "valeur": {
+          "count": 5.0,
+          "mean": 3326204.4,
+          "std": 4985910.587661726,
+          "min": 81.0,
+          "25%": 16766.0,
+          "50%": 20834.0,
+          "75%": 5373898.0,
+          "max": 11219443.0
+        },
+        "cible": {
+          "count": 5.0,
+          "mean": 3138471.4,
+          "std": 4892681.380080334,
+          "min": 78.0,
+          "25%": 16356.0,
+          "50%": 21078.0,
+          "75%": 4475890.0,
+          "max": 11178955.0
+        }
+      },
+      "categorical": {
+        "campagne": {
+          "unique_count": 1,
+          "sample_values": [
+            "2022-2023"
+          ]
+        },
+        "date": {
+          "unique_count": 1,
+          "sample_values": [
+            "2023-02-28"
+          ]
+        },
+        "variable": {
+          "unique_count": 5,
+          "sample_values": [
+            "ACTE(VGP)",
+            "DOSES(J07E1)",
+            "UNIVERS",
+            "PHARMACIES",
+            "POURCENTAGE"
+          ]
+        }
+      }
+    },
+    "date_time_range": {
+      "min": "2023-02-28",
+      "max": "2023-02-28"
+    },
+    "potential_date_columns": [
+      "date"
+    ],
+    "potential_geo_columns": [],
+    "sample_data": [
+      {
+        "campagne": "2022-2023",
+        "date": "2023-02-28",
+        "variable": "ACTE(VGP)",
+        "valeur": 5373898,
+        "cible": 4475890
+      },
+      {
+        "campagne": "2022-2023",
+        "date": "2023-02-28",
+        "variable": "DOSES(J07E1)",
+        "valeur": 11219443,
+        "cible": 11178955
+      },
+      {
+        "campagne": "2022-2023",
+        "date": "2023-02-28",
+        "variable": "UNIVERS",
+        "valeur": 20834,
+        "cible": 21078
+      }
+    ]
+  },
+  {
+    "file_name": "couverture-2022.csv",
+    "file_size_mb": 0.0,
+    "shape": [
+      52,
+      5
+    ],
+    "columns": [
+      "region",
+      "code",
+      "variable",
+      "groupe",
+      "valeur"
+    ],
+    "data_types": {
+      "region": "object",
+      "code": "int64",
+      "variable": "object",
+      "groupe": "object",
+      "valeur": "int64"
+    },
+    "missing_values": {
+      "region": 0,
+      "code": 0,
+      "variable": 0,
+      "groupe": 0,
+      "valeur": 0
+    },
+    "missing_percentage": {
+      "region": 0.0,
+      "code": 0.0,
+      "variable": 0.0,
+      "groupe": 0.0,
+      "valeur": 0.0
+    },
+    "duplicate_rows": 0,
+    "basic_stats": {
+      "numeric": {
+        "code": {
+          "count": 52.0,
+          "mean": 53.30769230769231,
+          "std": 27.557809797671613,
+          "min": 11.0,
+          "25%": 28.0,
+          "50%": 52.0,
+          "75%": 76.0,
+          "max": 94.0
+        },
+        "valeur": {
+          "count": 52.0,
+          "mean": 2362.75,
+          "std": 2318.300500535751,
+          "min": 83.0,
+          "25%": 397.25,
+          "50%": 847.0,
+          "75%": 3861.0,
+          "max": 6336.0
+        }
+      },
+      "categorical": {
+        "region": {
+          "unique_count": 13,
+          "sample_values": [
+            "11 - ILE-DE-France",
+            "24 - CENTRE-VAL-DE-LOIRE",
+            "27 - BOURGOGNE-FRANCHE-COMTE",
+            "28 - NORMANDIE",
+            "32 - HAUTS-DE-France"
+          ]
+        },
+        "variable": {
+          "unique_count": 2,
+          "sample_values": [
+            "ACTE(VGP)",
+            "DOSES(J07E1)"
+          ]
+        },
+        "groupe": {
+          "unique_count": 2,
+          "sample_values": [
+            "moins de 65 ans",
+            "65 ans et plus"
+          ]
+        }
+      }
+    },
+    "potential_date_columns": [],
+    "potential_geo_columns": [
+      "region"
+    ],
+    "sample_data": [
+      {
+        "region": "11 - ILE-DE-France",
+        "code": 11,
+        "variable": "ACTE(VGP)",
+        "groupe": "moins de 65 ans",
+        "valeur": 266
+      },
+      {
+        "region": "11 - ILE-DE-France",
+        "code": 11,
+        "variable": "DOSES(J07E1)",
+        "groupe": "moins de 65 ans",
+        "valeur": 478
+      },
+      {
+        "region": "24 - CENTRE-VAL-DE-LOIRE",
+        "code": 24,
+        "variable": "ACTE(VGP)",
+        "groupe": "moins de 65 ans",
+        "valeur": 276
+      }
+    ]
+  },
+  {
+    "file_name": "doses-actes-2022.csv",
+    "file_size_mb": 0.06,
+    "shape": [
+      1056,
+      6
+    ],
+    "columns": [
+      "campagne",
+      "date",
+      "jour",
+      "variable",
+      "groupe",
+      "valeur"
+    ],
+    "data_types": {
+      "campagne": "object",
+      "date": "object",
+      "jour": "int64",
+      "variable": "object",
+      "groupe": "object",
+      "valeur": "int64"
+    },
+    "missing_values": {
+      "campagne": 0,
+      "date": 0,
+      "jour": 0,
+      "variable": 0,
+      "groupe": 0,
+      "valeur": 0
+    },
+    "missing_percentage": {
+      "campagne": 0.0,
+      "date": 0.0,
+      "jour": 0.0,
+      "variable": 0.0,
+      "groupe": 0.0,
+      "valeur": 0.0
+    },
+    "duplicate_rows": 0,
+    "basic_stats": {
+      "numeric": {
+        "jour": {
+          "count": 1056.0,
+          "mean": 66.51515151515152,
+          "std": 38.14832312099506,
+          "min": 1.0,
+          "25%": 33.75,
+          "50%": 66.5,
+          "75%": 99.25,
+          "max": 134.0
+        },
+        "valeur": {
+          "count": 1056.0,
+          "mean": 30538.045454545456,
+          "std": 63757.50625923222,
+          "min": 2.0,
+          "25%": 580.5,
+          "50%": 4106.0,
+          "75%": 28523.5,
+          "max": 604048.0
+        }
+      },
+      "categorical": {
+        "campagne": {
+          "unique_count": 2,
+          "sample_values": [
+            "2021-2022",
+            "2022-2023"
+          ]
+        },
+        "date": {
+          "unique_count": 264,
+          "sample_values": [
+            "2021-10-22",
+            "2021-10-23",
+            "2021-10-24",
+            "2021-10-25",
+            "2021-10-26"
+          ]
+        },
+        "variable": {
+          "unique_count": 2,
+          "sample_values": [
+            "ACTE(VGP)",
+            "DOSES(J07E1)"
+          ]
+        },
+        "groupe": {
+          "unique_count": 2,
+          "sample_values": [
+            "65 ans et plus",
+            "moins de 65 ans"
+          ]
+        }
+      }
+    },
+    "date_time_range": {
+      "min": "2021-10-22",
+      "max": "2023-02-28"
+    },
+    "jour_time_range": {
+      "min": "1970-01-01",
+      "max": "1970-01-01"
+    },
+    "potential_date_columns": [
+      "date",
+      "jour"
+    ],
+    "potential_geo_columns": [],
+    "sample_data": [
+      {
+        "campagne": "2021-2022",
+        "date": "2021-10-22",
+        "jour": 1,
+        "variable": "ACTE(VGP)",
+        "groupe": "65 ans et plus",
+        "valeur": 117217
+      },
+      {
+        "campagne": "2021-2022",
+        "date": "2021-10-22",
+        "jour": 1,
+        "variable": "DOSES(J07E1)",
+        "groupe": "65 ans et plus",
+        "valeur": 567525
+      },
+      {
+        "campagne": "2021-2022",
+        "date": "2021-10-22",
+        "jour": 1,
+        "variable": "ACTE(VGP)",
+        "groupe": "moins de 65 ans",
+        "valeur": 24537
+      }
+    ]
+  },
+  {
+    "file_name": "campagne-2023.csv",
+    "file_size_mb": 0.0,
+    "shape": [
+      5,
+      5
+    ],
+    "columns": [
+      "campagne",
+      "date",
+      "variable",
+      "valeur",
+      "cible"
+    ],
+    "data_types": {
+      "campagne": "object",
+      "date": "object",
+      "variable": "object",
+      "valeur": "int64",
+      "cible": "int64"
+    },
+    "missing_values": {
+      "campagne": 0,
+      "date": 0,
+      "variable": 0,
+      "valeur": 0,
+      "cible": 0
+    },
+    "missing_percentage": {
+      "campagne": 0.0,
+      "date": 0.0,
+      "variable": 0.0,
+      "valeur": 0.0,
+      "cible": 0.0
+    },
+    "duplicate_rows": 0,
+    "basic_stats": {
+      "numeric": {
+        "valeur": {
+          "count": 5.0,
+          "mean": 3238634.8,
+          "std": 4740611.636982953,
+          "min": 83.0,
+          "25%": 16946.0,
+          "50%": 20585.0,
+          "75%": 5645127.0,
+          "max": 10510433.0
+        },
+        "cible": {
+          "count": 5.0,
+          "mean": 3326204.4,
+          "std": 4985910.587661726,
+          "min": 81.0,
+          "25%": 16766.0,
+          "50%": 20834.0,
+          "75%": 5373898.0,
+          "max": 11219443.0
+        }
+      },
+      "categorical": {
+        "campagne": {
+          "unique_count": 1,
+          "sample_values": [
+            "2023-2024"
+          ]
+        },
+        "date": {
+          "unique_count": 1,
+          "sample_values": [
+            "2024-02-28"
+          ]
+        },
+        "variable": {
+          "unique_count": 5,
+          "sample_values": [
+            "ACTE(VGP)",
+            "DOSES(J07E1)",
+            "UNIVERS",
+            "PHARMACIES",
+            "POURCENTAGE"
+          ]
+        }
+      }
+    },
+    "date_time_range": {
+      "min": "2024-02-28",
+      "max": "2024-02-28"
+    },
+    "potential_date_columns": [
+      "date"
+    ],
+    "potential_geo_columns": [],
+    "sample_data": [
+      {
+        "campagne": "2023-2024",
+        "date": "2024-02-28",
+        "variable": "ACTE(VGP)",
+        "valeur": 5645127,
+        "cible": 5373898
+      },
+      {
+        "campagne": "2023-2024",
+        "date": "2024-02-28",
+        "variable": "DOSES(J07E1)",
+        "valeur": 10510433,
+        "cible": 11219443
+      },
+      {
+        "campagne": "2023-2024",
+        "date": "2024-02-28",
+        "variable": "UNIVERS",
+        "valeur": 20585,
+        "cible": 20834
+      }
+    ]
+  },
+  {
+    "file_name": "couverture-2023.csv",
+    "file_size_mb": 0.0,
+    "shape": [
+      52,
+      5
+    ],
+    "columns": [
+      "region",
+      "code",
+      "variable",
+      "groupe",
+      "valeur"
+    ],
+    "data_types": {
+      "region": "object",
+      "code": "int64",
+      "variable": "object",
+      "groupe": "object",
+      "valeur": "int64"
+    },
+    "missing_values": {
+      "region": 0,
+      "code": 0,
+      "variable": 0,
+      "groupe": 0,
+      "valeur": 0
+    },
+    "missing_percentage": {
+      "region": 0.0,
+      "code": 0.0,
+      "variable": 0.0,
+      "groupe": 0.0,
+      "valeur": 0.0
+    },
+    "duplicate_rows": 0,
+    "basic_stats": {
+      "numeric": {
+        "code": {
+          "count": 52.0,
+          "mean": 53.30769230769231,
+          "std": 27.557809797671613,
+          "min": 11.0,
+          "25%": 28.0,
+          "50%": 52.0,
+          "75%": 76.0,
+          "max": 94.0
+        },
+        "valeur": {
+          "count": 52.0,
+          "mean": 2315.096153846154,
+          "std": 2216.0844489077576,
+          "min": 89.0,
+          "25%": 352.5,
+          "50%": 886.5,
+          "75%": 3783.75,
+          "max": 6068.0
+        }
+      },
+      "categorical": {
+        "region": {
+          "unique_count": 13,
+          "sample_values": [
+            "11 - ILE-DE-France",
+            "24 - CENTRE-VAL-DE-LOIRE",
+            "27 - BOURGOGNE-FRANCHE-COMTE",
+            "28 - NORMANDIE",
+            "32 - HAUTS-DE-France"
+          ]
+        },
+        "variable": {
+          "unique_count": 2,
+          "sample_values": [
+            "ACTE(VGP)",
+            "DOSES(J07E1)"
+          ]
+        },
+        "groupe": {
+          "unique_count": 2,
+          "sample_values": [
+            "moins de 65 ans",
+            "65 ans et plus"
+          ]
+        }
+      }
+    },
+    "potential_date_columns": [],
+    "potential_geo_columns": [
+      "region"
+    ],
+    "sample_data": [
+      {
+        "region": "11 - ILE-DE-France",
+        "code": 11,
+        "variable": "ACTE(VGP)",
+        "groupe": "moins de 65 ans",
+        "valeur": 262
+      },
+      {
+        "region": "11 - ILE-DE-France",
+        "code": 11,
+        "variable": "DOSES(J07E1)",
+        "groupe": "moins de 65 ans",
+        "valeur": 425
+      },
+      {
+        "region": "24 - CENTRE-VAL-DE-LOIRE",
+        "code": 24,
+        "variable": "ACTE(VGP)",
+        "groupe": "moins de 65 ans",
+        "valeur": 293
+      }
+    ]
+  },
+  {
+    "file_name": "doses-actes-2023.csv",
+    "file_size_mb": 0.06,
+    "shape": [
+      1076,
+      6
+    ],
+    "columns": [
+      "campagne",
+      "date",
+      "jour",
+      "variable",
+      "groupe",
+      "valeur"
+    ],
+    "data_types": {
+      "campagne": "object",
+      "date": "object",
+      "jour": "int64",
+      "variable": "object",
+      "groupe": "object",
+      "valeur": "int64"
+    },
+    "missing_values": {
+      "campagne": 0,
+      "date": 0,
+      "jour": 0,
+      "variable": 0,
+      "groupe": 0,
+      "valeur": 0
+    },
+    "missing_percentage": {
+      "campagne": 0.0,
+      "date": 0.0,
+      "jour": 0.0,
+      "variable": 0.0,
+      "groupe": 0.0,
+      "valeur": 0.0
+    },
+    "duplicate_rows": 0,
+    "basic_stats": {
+      "numeric": {
+        "jour": {
+          "count": 1076.0,
+          "mean": 67.75092936802974,
+          "std": 38.845397190097074,
+          "min": 1.0,
+          "25%": 34.0,
+          "50%": 68.0,
+          "75%": 101.0,
+          "max": 135.0
+        },
+        "valeur": {
+          "count": 1076.0,
+          "mean": 30435.77973977695,
+          "std": 56490.96891035336,
+          "min": 2.0,
+          "25%": 538.75,
+          "50%": 5231.0,
+          "75%": 32029.25,
+          "max": 555059.0
+        }
+      },
+      "categorical": {
+        "campagne": {
+          "unique_count": 2,
+          "sample_values": [
+            "2022-2023",
+            "2023-2024"
+          ]
+        },
+        "date": {
+          "unique_count": 269,
+          "sample_values": [
+            "2022-10-18",
+            "2022-10-19",
+            "2022-10-20",
+            "2022-10-21",
+            "2022-10-22"
+          ]
+        },
+        "variable": {
+          "unique_count": 2,
+          "sample_values": [
+            "ACTE(VGP)",
+            "DOSES(J07E1)"
+          ]
+        },
+        "groupe": {
+          "unique_count": 2,
+          "sample_values": [
+            "65 ans et plus",
+            "moins de 65 ans"
+          ]
+        }
+      }
+    },
+    "date_time_range": {
+      "min": "2022-10-18",
+      "max": "2024-02-28"
+    },
+    "jour_time_range": {
+      "min": "1970-01-01",
+      "max": "1970-01-01"
+    },
+    "potential_date_columns": [
+      "date",
+      "jour"
+    ],
+    "potential_geo_columns": [],
+    "sample_data": [
+      {
+        "campagne": "2022-2023",
+        "date": "2022-10-18",
+        "jour": 1,
+        "variable": "ACTE(VGP)",
+        "groupe": "65 ans et plus",
+        "valeur": 149739
+      },
+      {
+        "campagne": "2022-2023",
+        "date": "2022-10-18",
+        "jour": 1,
+        "variable": "DOSES(J07E1)",
+        "groupe": "65 ans et plus",
+        "valeur": 555059
+      },
+      {
+        "campagne": "2022-2023",
+        "date": "2022-10-18",
+        "jour": 1,
+        "variable": "ACTE(VGP)",
+        "groupe": "moins de 65 ans",
+        "valeur": 37380
+      }
+    ]
+  },
+  {
+    "file_name": "campagne-2024.csv",
+    "file_size_mb": 0.0,
+    "shape": [
+      5,
+      5
+    ],
+    "columns": [
+      "campagne",
+      "date",
+      "variable",
+      "valeur",
+      "cible"
+    ],
+    "data_types": {
+      "campagne": "object",
+      "date": "object",
+      "variable": "object",
+      "valeur": "int64",
+      "cible": "int64"
+    },
+    "missing_values": {
+      "campagne": 0,
+      "date": 0,
+      "variable": 0,
+      "valeur": 0,
+      "cible": 0
+    },
+    "missing_percentage": {
+      "campagne": 0.0,
+      "date": 0.0,
+      "variable": 0.0,
+      "valeur": 0.0,
+      "cible": 0.0
+    },
+    "duplicate_rows": 0,
+    "basic_stats": {
+      "numeric": {
+        "valeur": {
+          "count": 5.0,
+          "mean": 3485686.6,
+          "std": 4990507.541657792,
+          "min": 89.0,
+          "25%": 17892.0,
+          "50%": 20286.0,
+          "75%": 6554867.0,
+          "max": 10835299.0
+        },
+        "cible": {
+          "count": 5.0,
+          "mean": 3224551.6,
+          "std": 4721247.154625863,
+          "min": 83.0,
+          "25%": 16927.0,
+          "50%": 20579.0,
+          "75%": 5615413.0,
+          "max": 10469756.0
+        }
+      },
+      "categorical": {
+        "campagne": {
+          "unique_count": 1,
+          "sample_values": [
+            "2024-2025"
+          ]
+        },
+        "date": {
+          "unique_count": 1,
+          "sample_values": [
+            "2025-01-28"
+          ]
+        },
+        "variable": {
+          "unique_count": 5,
+          "sample_values": [
+            "ACTE(VGP)",
+            "DOSES(J07E1)",
+            "UNIVERS",
+            "PHARMACIES",
+            "POURCENTAGE"
+          ]
+        }
+      }
+    },
+    "date_time_range": {
+      "min": "2025-01-28",
+      "max": "2025-01-28"
+    },
+    "potential_date_columns": [
+      "date"
+    ],
+    "potential_geo_columns": [],
+    "sample_data": [
+      {
+        "campagne": "2024-2025",
+        "date": "2025-01-28",
+        "variable": "ACTE(VGP)",
+        "valeur": 6554867,
+        "cible": 5615413
+      },
+      {
+        "campagne": "2024-2025",
+        "date": "2025-01-28",
+        "variable": "DOSES(J07E1)",
+        "valeur": 10835299,
+        "cible": 10469756
+      },
+      {
+        "campagne": "2024-2025",
+        "date": "2025-01-28",
+        "variable": "UNIVERS",
+        "valeur": 20286,
+        "cible": 20579
+      }
+    ]
+  },
+  {
+    "file_name": "couverture-2024 (3).csv",
+    "file_size_mb": 0.0,
+    "shape": [
+      52,
+      5
+    ],
+    "columns": [
+      "region",
+      "code",
+      "variable",
+      "groupe",
+      "valeur"
+    ],
+    "data_types": {
+      "region": "object",
+      "code": "int64",
+      "variable": "object",
+      "groupe": "object",
+      "valeur": "int64"
+    },
+    "missing_values": {
+      "region": 0,
+      "code": 0,
+      "variable": 0,
+      "groupe": 0,
+      "valeur": 0
+    },
+    "missing_percentage": {
+      "region": 0.0,
+      "code": 0.0,
+      "variable": 0.0,
+      "groupe": 0.0,
+      "valeur": 0.0
+    },
+    "duplicate_rows": 0,
+    "basic_stats": {
+      "numeric": {
+        "code": {
+          "count": 52.0,
+          "mean": 53.30769230769231,
+          "std": 27.557809797671613,
+          "min": 11.0,
+          "25%": 28.0,
+          "50%": 52.0,
+          "75%": 76.0,
+          "max": 94.0
+        },
+        "valeur": {
+          "count": 52.0,
+          "mean": 2429.153846153846,
+          "std": 2222.660500696736,
+          "min": 138.0,
+          "25%": 405.75,
+          "50%": 1083.0,
+          "75%": 4064.5,
+          "max": 6097.0
+        }
+      },
+      "categorical": {
+        "region": {
+          "unique_count": 13,
+          "sample_values": [
+            "11 - ILE-DE-France",
+            "24 - CENTRE-VAL-DE-LOIRE",
+            "27 - BOURGOGNE-FRANCHE-COMTE",
+            "28 - NORMANDIE",
+            "32 - HAUTS-DE-France"
+          ]
+        },
+        "variable": {
+          "unique_count": 2,
+          "sample_values": [
+            "ACTE(VGP)",
+            "DOSES(J07E1)"
+          ]
+        },
+        "groupe": {
+          "unique_count": 2,
+          "sample_values": [
+            "65 ans et plus",
+            "moins de 65 ans"
+          ]
+        }
+      }
+    },
+    "potential_date_columns": [],
+    "potential_geo_columns": [
+      "region"
+    ],
+    "sample_data": [
+      {
+        "region": "11 - ILE-DE-France",
+        "code": 11,
+        "variable": "ACTE(VGP)",
+        "groupe": "65 ans et plus",
+        "valeur": 3930
+      },
+      {
+        "region": "11 - ILE-DE-France",
+        "code": 11,
+        "variable": "DOSES(J07E1)",
+        "groupe": "65 ans et plus",
+        "valeur": 5433
+      },
+      {
+        "region": "11 - ILE-DE-France",
+        "code": 11,
+        "variable": "ACTE(VGP)",
+        "groupe": "moins de 65 ans",
+        "valeur": 320
+      }
+    ]
+  },
+  {
+    "file_name": "doses-actes-2024.csv",
+    "file_size_mb": 0.05,
+    "shape": [
+      964,
+      6
+    ],
+    "columns": [
+      "campagne",
+      "date",
+      "jour",
+      "variable",
+      "groupe",
+      "valeur"
+    ],
+    "data_types": {
+      "campagne": "object",
+      "date": "object",
+      "jour": "int64",
+      "variable": "object",
+      "groupe": "object",
+      "valeur": "int64"
+    },
+    "missing_values": {
+      "campagne": 0,
+      "date": 0,
+      "jour": 0,
+      "variable": 0,
+      "groupe": 0,
+      "valeur": 0
+    },
+    "missing_percentage": {
+      "campagne": 0.0,
+      "date": 0.0,
+      "jour": 0.0,
+      "variable": 0.0,
+      "groupe": 0.0,
+      "valeur": 0.0
+    },
+    "duplicate_rows": 0,
+    "basic_stats": {
+      "numeric": {
+        "jour": {
+          "count": 964.0,
+          "mean": 61.62240663900415,
+          "std": 36.27211333276174,
+          "min": 1.0,
+          "25%": 31.0,
+          "50%": 61.0,
+          "75%": 91.0,
+          "max": 135.0
+        },
+        "valeur": {
+          "count": 964.0,
+          "mean": 34798.47510373444,
+          "std": 55264.906131600204,
+          "min": 2.0,
+          "25%": 1104.0,
+          "50%": 13215.5,
+          "75%": 38561.25,
+          "max": 460513.0
+        }
+      },
+      "categorical": {
+        "campagne": {
+          "unique_count": 2,
+          "sample_values": [
+            "2023-2024",
+            "2024-2025"
+          ]
+        },
+        "date": {
+          "unique_count": 241,
+          "sample_values": [
+            "2023-10-17",
+            "2023-10-18",
+            "2023-10-19",
+            "2023-10-20",
+            "2023-10-21"
+          ]
+        },
+        "variable": {
+          "unique_count": 2,
+          "sample_values": [
+            "ACTE(VGP)",
+            "DOSES(J07E1)"
+          ]
+        },
+        "groupe": {
+          "unique_count": 2,
+          "sample_values": [
+            "65 ans et plus",
+            "moins de 65 ans"
+          ]
+        }
+      }
+    },
+    "date_time_range": {
+      "min": "2023-10-17",
+      "max": "2025-01-28"
+    },
+    "jour_time_range": {
+      "min": "1970-01-01",
+      "max": "1970-01-01"
+    },
+    "potential_date_columns": [
+      "date",
+      "jour"
+    ],
+    "potential_geo_columns": [],
+    "sample_data": [
+      {
+        "campagne": "2023-2024",
+        "date": "2023-10-17",
+        "jour": 1,
+        "variable": "ACTE(VGP)",
+        "groupe": "65 ans et plus",
+        "valeur": 165358
+      },
+      {
+        "campagne": "2023-2024",
+        "date": "2023-10-17",
+        "jour": 1,
+        "variable": "DOSES(J07E1)",
+        "groupe": "65 ans et plus",
+        "valeur": 460513
+      },
+      {
+        "campagne": "2023-2024",
+        "date": "2023-10-17",
+        "jour": 1,
+        "variable": "ACTE(VGP)",
+        "groupe": "moins de 65 ans",
+        "valeur": 45120
+      }
+    ]
+  },
+  {
+    "file_name": "grippe-passages-aux-urgences-et-actes-sos-medecins-departement.csv",
+    "file_size_mb": 12.75,
+    "shape": [
+      157040,
+      10
+    ],
+    "columns": [
+      "1er jour de la semaine",
+      "Semaine",
+      "Département Code",
+      "Département",
+      "Classe d'âge",
+      "Taux de passages aux urgences pour grippe",
+      "Taux d'hospitalisations après passages aux urgences pour grippe",
+      "Taux d'actes médicaux SOS médecins pour grippe",
+      "Région",
+      "Région Code"
+    ],
+    "data_types": {
+      "1er jour de la semaine": "object",
+      "Semaine": "object",
+      "Département Code": "object",
+      "Département": "object",
+      "Classe d'âge": "object",
+      "Taux de passages aux urgences pour grippe": "float64",
+      "Taux d'hospitalisations après passages aux urgences pour grippe": "float64",
+      "Taux d'actes médicaux SOS médecins pour grippe": "float64",
+      "Région": "object",
+      "Région Code": "int64"
+    },
+    "missing_values": {
+      "1er jour de la semaine": 0,
+      "Semaine": 0,
+      "Département Code": 0,
+      "Département": 0,
+      "Classe d'âge": 0,
+      "Taux de passages aux urgences pour grippe": 5422,
+      "Taux d'hospitalisations après passages aux urgences pour grippe": 7357,
+      "Taux d'actes médicaux SOS médecins pour grippe": 88242,
+      "Région": 0,
+      "Région Code": 0
+    },
+    "missing_percentage": {
+      "1er jour de la semaine": 0.0,
+      "Semaine": 0.0,
+      "Département Code": 0.0,
+      "Département": 0.0,
+      "Classe d'âge": 0.0,
+      "Taux de passages aux urgences pour grippe": 3.45,
+      "Taux d'hospitalisations après passages aux urgences pour grippe": 4.68,
+      "Taux d'actes médicaux SOS médecins pour grippe": 56.19,
+      "Région": 0.0,
+      "Région Code": 0.0
+    },
+    "duplicate_rows": 0,
+    "basic_stats": {
+      "numeric": {
+        "Taux de passages aux urgences pour grippe": {
+          "count": 151618.0,
+          "mean": 657.2845379943693,
+          "std": 1664.844144098545,
+          "min": 0.0,
+          "25%": 0.0,
+          "50%": 56.785917093,
+          "75%": 447.09388972,
+          "max": 28865.979381
+        },
+        "Taux d'hospitalisations après passages aux urgences pour grippe": {
+          "count": 149683.0,
+          "mean": 509.49837935616546,
+          "std": 1945.8763792050413,
+          "min": 0.0,
+          "25%": 0.0,
+          "50%": 0.0,
+          "75%": 0.0,
+          "max": 100000.0
+        },
+        "Taux d'actes médicaux SOS médecins pour grippe": {
+          "count": 68798.0,
+          "mean": 3481.8761833793,
+          "std": 5840.741944242159,
+          "min": 0.0,
+          "25%": 0.0,
+          "50%": 1071.4285714,
+          "75%": 3985.5072464,
+          "max": 100000.0
+        },
+        "Région Code": {
+          "count": 157040.0,
+          "mean": 79.3076923076923,
+          "std": 157.13261502493557,
+          "min": 1.0,
+          "25%": 27.0,
+          "50%": 52.5,
+          "75%": 76.0,
+          "max": 978.0
+        }
+      },
+      "categorical": {
+        "1er jour de la semaine": {
+          "unique_count": 302,
+          "sample_values": [
+            "2020-12-21",
+            "2020-12-28",
+            "2021-01-04",
+            "2021-01-18",
+            "2021-02-01"
+          ]
+        },
+        "Semaine": {
+          "unique_count": 302,
+          "sample_values": [
+            "2020-S52",
+            "2020-S53",
+            "2021-S01",
+            "2021-S03",
+            "2021-S05"
+          ]
+        },
+        "Département Code": {
+          "unique_count": 104,
+          "sample_values": [
+            "61",
+            "62",
+            "63",
+            "64",
+            "65"
+          ]
+        },
+        "Département": {
+          "unique_count": 104,
+          "sample_values": [
+            "Orne",
+            "Pas-de-Calais",
+            "Puy-de-Dôme",
+            "Pyrénées-Atlantiques",
+            "Hautes-Pyrénées"
+          ]
+        },
+        "Classe d'âge": {
+          "unique_count": 5,
+          "sample_values": [
+            "05-14 ans",
+            "65 ans ou plus",
+            "00-04 ans",
+            "Tous âges",
+            "15-64 ans"
+          ]
+        }
+      }
+    },
+    "1er jour de la semaine_time_range": {
+      "min": "2019-12-30",
+      "max": "2025-10-06"
+    },
+    "potential_date_columns": [
+      "1er jour de la semaine",
+      "Semaine"
+    ],
+    "potential_geo_columns": [],
+    "sample_data": [
+      {
+        "1er jour de la semaine": "2020-12-21",
+        "Semaine": "2020-S52",
+        "Département Code": "61",
+        "Département": "Orne",
+        "Classe d'âge": "05-14 ans",
+        "Taux de passages aux urgences pour grippe": 0.0,
+        "Taux d'hospitalisations après passages aux urgences pour grippe": 0.0,
+        "Taux d'actes médicaux SOS médecins pour grippe": NaN,
+        "Région": "Normandie",
+        "Région Code": 28
+      },
+      {
+        "1er jour de la semaine": "2020-12-21",
+        "Semaine": "2020-S52",
+        "Département Code": "61",
+        "Département": "Orne",
+        "Classe d'âge": "65 ans ou plus",
+        "Taux de passages aux urgences pour grippe": 0.0,
+        "Taux d'hospitalisations après passages aux urgences pour grippe": 0.0,
+        "Taux d'actes médicaux SOS médecins pour grippe": NaN,
+        "Région": "Normandie",
+        "Région Code": 28
+      },
+      {
+        "1er jour de la semaine": "2020-12-28",
+        "Semaine": "2020-S53",
+        "Département Code": "61",
+        "Département": "Orne",
+        "Classe d'âge": "00-04 ans",
+        "Taux de passages aux urgences pour grippe": 500.0,
+        "Taux d'hospitalisations après passages aux urgences pour grippe": 0.0,
+        "Taux d'actes médicaux SOS médecins pour grippe": NaN,
+        "Région": "Normandie",
+        "Région Code": 28
+      }
+    ]
+  },
+  {
+    "file_name": "grippe-passages-aux-urgences-et-actes-sos-medecins-france.csv",
+    "file_size_mb": 0.1,
+    "shape": [
+      1510,
+      6
+    ],
+    "columns": [
+      "1er jour de la semaine",
+      "Semaine",
+      "Classe d'âge",
+      "Taux de passages aux urgences pour grippe",
+      "Taux d'hospitalisations après passages aux urgences pour grippe",
+      "Taux d'actes médicaux SOS médecins pour grippe"
+    ],
+    "data_types": {
+      "1er jour de la semaine": "object",
+      "Semaine": "object",
+      "Classe d'âge": "object",
+      "Taux de passages aux urgences pour grippe": "float64",
+      "Taux d'hospitalisations après passages aux urgences pour grippe": "float64",
+      "Taux d'actes médicaux SOS médecins pour grippe": "float64"
+    },
+    "missing_values": {
+      "1er jour de la semaine": 0,
+      "Semaine": 0,
+      "Classe d'âge": 0,
+      "Taux de passages aux urgences pour grippe": 0,
+      "Taux d'hospitalisations après passages aux urgences pour grippe": 0,
+      "Taux d'actes médicaux SOS médecins pour grippe": 0
+    },
+    "missing_percentage": {
+      "1er jour de la semaine": 0.0,
+      "Semaine": 0.0,
+      "Classe d'âge": 0.0,
+      "Taux de passages aux urgences pour grippe": 0.0,
+      "Taux d'hospitalisations après passages aux urgences pour grippe": 0.0,
+      "Taux d'actes médicaux SOS médecins pour grippe": 0.0
+    },
+    "duplicate_rows": 0,
+    "basic_stats": {
+      "numeric": {
+        "Taux de passages aux urgences pour grippe": {
+          "count": 1510.0,
+          "mean": 719.5622410772306,
+          "std": 1457.7291300934803,
+          "min": 4.1911733888,
+          "25%": 71.93124152325001,
+          "50%": 147.059066815,
+          "75%": 551.502648585,
+          "max": 12540.462231
+        },
+        "Taux d'hospitalisations après passages aux urgences pour grippe": {
+          "count": 1510.0,
+          "mean": 538.8533939309335,
+          "std": 1155.6418757770348,
+          "min": 0.0,
+          "25%": 31.322133983,
+          "50%": 78.9513549495,
+          "75%": 385.5389052125,
+          "max": 9655.1724138
+        },
+        "Taux d'actes médicaux SOS médecins pour grippe": {
+          "count": 1510.0,
+          "mean": 3582.818033215562,
+          "std": 5347.2841566593725,
+          "min": 10.471204188,
+          "25%": 444.1643996375,
+          "50%": 1472.21303755,
+          "75%": 3916.722143925,
+          "max": 36075.512618
+        }
+      },
+      "categorical": {
+        "1er jour de la semaine": {
+          "unique_count": 302,
+          "sample_values": [
+            "2019-12-30",
+            "2020-01-06",
+            "2020-01-13",
+            "2020-01-20",
+            "2020-01-27"
+          ]
+        },
+        "Semaine": {
+          "unique_count": 302,
+          "sample_values": [
+            "2020-S01",
+            "2020-S02",
+            "2020-S03",
+            "2020-S04",
+            "2020-S05"
+          ]
+        },
+        "Classe d'âge": {
+          "unique_count": 5,
+          "sample_values": [
+            "Tous âges",
+            "15-64 ans",
+            "65 ans ou plus",
+            "05-14 ans",
+            "00-04 ans"
+          ]
+        }
+      }
+    },
+    "1er jour de la semaine_time_range": {
+      "min": "2019-12-30",
+      "max": "2025-10-06"
+    },
+    "potential_date_columns": [
+      "1er jour de la semaine",
+      "Semaine"
+    ],
+    "potential_geo_columns": [],
+    "sample_data": [
+      {
+        "1er jour de la semaine": "2019-12-30",
+        "Semaine": "2020-S01",
+        "Classe d'âge": "Tous âges",
+        "Taux de passages aux urgences pour grippe": 900.94982103,
+        "Taux d'hospitalisations après passages aux urgences pour grippe": 400.70930152,
+        "Taux d'actes médicaux SOS médecins pour grippe": 4468.3846483
+      },
+      {
+        "1er jour de la semaine": "2020-01-06",
+        "Semaine": "2020-S02",
+        "Classe d'âge": "15-64 ans",
+        "Taux de passages aux urgences pour grippe": 810.70694378,
+        "Taux d'hospitalisations après passages aux urgences pour grippe": 471.76050439,
+        "Taux d'actes médicaux SOS médecins pour grippe": 6489.1711448
+      },
+      {
+        "1er jour de la semaine": "2020-01-06",
+        "Semaine": "2020-S02",
+        "Classe d'âge": "65 ans ou plus",
+        "Taux de passages aux urgences pour grippe": 231.13371085,
+        "Taux d'hospitalisations après passages aux urgences pour grippe": 271.61463447,
+        "Taux d'actes médicaux SOS médecins pour grippe": 1668.7268232
+      }
+    ]
+  },
+  {
+    "file_name": "grippe-passages-urgences-et-actes-sos-medecin_reg.csv",
+    "file_size_mb": 2.0,
+    "shape": [
+      27180,
+      8
+    ],
+    "columns": [
+      "1er jour de la semaine",
+      "Semaine",
+      "Région Code",
+      "Région",
+      "Classe d'âge",
+      "Taux de passages aux urgences pour grippe",
+      "Taux d'hospitalisations après passages aux urgences pour grippe",
+      "Taux d'actes médicaux SOS médecins pour grippe"
+    ],
+    "data_types": {
+      "1er jour de la semaine": "object",
+      "Semaine": "object",
+      "Région Code": "int64",
+      "Région": "object",
+      "Classe d'âge": "object",
+      "Taux de passages aux urgences pour grippe": "float64",
+      "Taux d'hospitalisations après passages aux urgences pour grippe": "float64",
+      "Taux d'actes médicaux SOS médecins pour grippe": "float64"
+    },
+    "missing_values": {
+      "1er jour de la semaine": 0,
+      "Semaine": 0,
+      "Région Code": 0,
+      "Région": 0,
+      "Classe d'âge": 0,
+      "Taux de passages aux urgences pour grippe": 890,
+      "Taux d'hospitalisations après passages aux urgences pour grippe": 897,
+      "Taux d'actes médicaux SOS médecins pour grippe": 6045
+    },
+    "missing_percentage": {
+      "1er jour de la semaine": 0.0,
+      "Semaine": 0.0,
+      "Région Code": 0.0,
+      "Région": 0.0,
+      "Classe d'âge": 0.0,
+      "Taux de passages aux urgences pour grippe": 3.27,
+      "Taux d'hospitalisations après passages aux urgences pour grippe": 3.3,
+      "Taux d'actes médicaux SOS médecins pour grippe": 22.24
+    },
+    "duplicate_rows": 0,
+    "basic_stats": {
+      "numeric": {
+        "Région Code": {
+          "count": 27180.0,
+          "mean": 39.388888888888886,
+          "std": 32.28774120136846,
+          "min": 1.0,
+          "25%": 6.0,
+          "50%": 30.0,
+          "75%": 75.0,
+          "max": 94.0
+        },
+        "Taux de passages aux urgences pour grippe": {
+          "count": 26290.0,
+          "mean": 681.7098092500918,
+          "std": 1502.111518559362,
+          "min": 0.0,
+          "25%": 23.98406421525,
+          "50%": 119.60880943000001,
+          "75%": 578.0738407875,
+          "max": 22580.645161
+        },
+        "Taux d'hospitalisations après passages aux urgences pour grippe": {
+          "count": 26283.0,
+          "mean": 518.0625813525626,
+          "std": 1471.5969942031718,
+          "min": 0.0,
+          "25%": 0.0,
+          "50%": 0.0,
+          "75%": 285.578360745,
+          "max": 33333.333333
+        },
+        "Taux d'actes médicaux SOS médecins pour grippe": {
+          "count": 21135.0,
+          "mean": 3508.979649872269,
+          "std": 5669.043566298279,
+          "min": 0.0,
+          "25%": 263.78266145500004,
+          "50%": 1204.8192771,
+          "75%": 3876.4109498999997,
+          "max": 60975.609756
+        }
+      },
+      "categorical": {
+        "1er jour de la semaine": {
+          "unique_count": 302,
+          "sample_values": [
+            "2023-02-20",
+            "2023-02-27",
+            "2023-03-13",
+            "2023-03-20",
+            "2023-03-27"
+          ]
+        },
+        "Semaine": {
+          "unique_count": 302,
+          "sample_values": [
+            "2023-S08",
+            "2023-S09",
+            "2023-S11",
+            "2023-S12",
+            "2023-S13"
+          ]
+        },
+        "Région": {
+          "unique_count": 18,
+          "sample_values": [
+            "Mayotte",
+            "Île-de-France",
+            "Hauts-de-France",
+            "Normandie",
+            "Pays de la Loire"
+          ]
+        },
+        "Classe d'âge": {
+          "unique_count": 5,
+          "sample_values": [
+            "00-04 ans",
+            "15-64 ans",
+            "65 ans ou plus",
+            "05-14 ans",
+            "Tous âges"
+          ]
+        }
+      }
+    },
+    "1er jour de la semaine_time_range": {
+      "min": "2019-12-30",
+      "max": "2025-10-06"
+    },
+    "potential_date_columns": [
+      "1er jour de la semaine",
+      "Semaine"
+    ],
+    "potential_geo_columns": [],
+    "sample_data": [
+      {
+        "1er jour de la semaine": "2023-02-20",
+        "Semaine": "2023-S08",
+        "Région Code": 6,
+        "Région": "Mayotte",
+        "Classe d'âge": "00-04 ans",
+        "Taux de passages aux urgences pour grippe": 383.14176245,
+        "Taux d'hospitalisations après passages aux urgences pour grippe": 1562.5,
+        "Taux d'actes médicaux SOS médecins pour grippe": NaN
+      },
+      {
+        "1er jour de la semaine": "2023-02-20",
+        "Semaine": "2023-S08",
+        "Région Code": 6,
+        "Région": "Mayotte",
+        "Classe d'âge": "15-64 ans",
+        "Taux de passages aux urgences pour grippe": 728.59744991,
+        "Taux d'hospitalisations après passages aux urgences pour grippe": 0.0,
+        "Taux d'actes médicaux SOS médecins pour grippe": NaN
+      },
+      {
+        "1er jour de la semaine": "2023-02-20",
+        "Semaine": "2023-S08",
+        "Région Code": 6,
+        "Région": "Mayotte",
+        "Classe d'âge": "65 ans ou plus",
+        "Taux de passages aux urgences pour grippe": 2127.6595745,
+        "Taux d'hospitalisations après passages aux urgences pour grippe": 0.0,
+        "Taux d'actes médicaux SOS médecins pour grippe": NaN
+      }
+    ]
+  }
+]

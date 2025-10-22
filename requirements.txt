@@ -1,0 +1,12 @@
+Pandas
+NumPy
+Scikit-learn
+Statsmodels
+Plotly
+Matplotlib
+Seaborn
+Streamlit
+Dash
+GeoPandas
+Folium
+openpyxl

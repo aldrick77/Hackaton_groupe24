@@ -1,0 +1,791 @@
+================================================================================
+RAPPORT D'EXPLORATION DES DONNÉES - HACKATHON GRIPPE
+================================================================================
+
+Généré le : 2025-10-21 08:57:23
+Nombre de datasets analysés : 36
+
+1. campagne-2021.csv
+--------------------------------------------------
+📊 Taille : 5 lignes × 5 colonnes
+💾 Taille fichier : 0.25 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - campagne (object) - 0.0% manquants
+   - date (object) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+   - cible (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : []
+📅 Colonnes temporelles détectées : ['date']
+   📅 Période date: 2022-01-01 à 2022-01-01
+
+================================================================================
+
+2. campagne-2022.csv
+--------------------------------------------------
+📊 Taille : 5 lignes × 5 colonnes
+💾 Taille fichier : 0.25 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - campagne (object) - 0.0% manquants
+   - date (object) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+   - cible (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : []
+📅 Colonnes temporelles détectées : ['date']
+   📅 Période date: 2023-01-01 à 2023-01-01
+
+================================================================================
+
+3. campagne-2023.csv
+--------------------------------------------------
+📊 Taille : 5 lignes × 5 colonnes
+💾 Taille fichier : 0.26 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - campagne (object) - 0.0% manquants
+   - date (object) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+   - cible (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : []
+📅 Colonnes temporelles détectées : ['date']
+   📅 Période date: 2024-01-01 à 2024-01-01
+
+================================================================================
+
+4. campagne-2024.csv
+--------------------------------------------------
+📊 Taille : 5 lignes × 5 colonnes
+💾 Taille fichier : 0.26 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - campagne (object) - 0.0% manquants
+   - date (object) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+   - cible (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : []
+📅 Colonnes temporelles détectées : ['date']
+   📅 Période date: 2025-01-01 à 2025-01-01
+
+================================================================================
+
+5. couverture-2021.csv
+--------------------------------------------------
+📊 Taille : 52 lignes × 5 colonnes
+💾 Taille fichier : 2.83 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - region (object) - 0.0% manquants
+   - code (int64) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - groupe (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : ['region']
+📅 Colonnes temporelles détectées : []
+
+================================================================================
+
+6. couverture-2022.csv
+--------------------------------------------------
+📊 Taille : 52 lignes × 5 colonnes
+💾 Taille fichier : 2.84 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - region (object) - 0.0% manquants
+   - code (int64) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - groupe (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : ['region']
+📅 Colonnes temporelles détectées : []
+
+================================================================================
+
+7. couverture-2023.csv
+--------------------------------------------------
+📊 Taille : 52 lignes × 5 colonnes
+💾 Taille fichier : 2.89 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - region (object) - 0.0% manquants
+   - code (int64) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - groupe (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : ['region']
+📅 Colonnes temporelles détectées : []
+
+================================================================================
+
+8. couverture-2024 (3).csv
+--------------------------------------------------
+📊 Taille : 52 lignes × 5 colonnes
+💾 Taille fichier : 2.89 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - region (object) - 0.0% manquants
+   - code (int64) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - groupe (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : ['region']
+📅 Colonnes temporelles détectées : []
+
+================================================================================
+
+9. couvertures-vaccinales-des-adolescent-et-adultes-departement.csv
+--------------------------------------------------
+📊 Taille : 1414 lignes × 17 colonnes
+💾 Taille fichier : 108.66 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - Année (int64) - 0.0% manquants
+   - Département Code (object) - 0.0% manquants
+   - Département (object) - 0.0% manquants
+   - HPV filles 1 dose à 15 ans (float64) - 2.4% manquants
+   - HPV filles 2 doses à 16 ans (float64) - 2.4% manquants
+   - HPV garçons 1 dose à 15 ans (float64) - 78.78% manquants
+   - HPV garçons 2 doses à 16 ans (float64) - 78.78% manquants
+   - Méningocoque C 10-14 ans (float64) - 23.2% manquants
+   - Méningocoque C 15-19 ans (float64) - 25.25% manquants
+   - Méningocoque C 20-24 ans (float64) - 93.21% manquants
+   - Grippe moins de 65 ans à risque (float64) - 37.2% manquants
+   - Grippe 65 ans et plus (float64) - 37.2% manquants
+   - Grippe 65-74 ans (float64) - 79.0% manquants
+   - Grippe 75 ans et plus (float64) - 79.0% manquants
+   - Covid-19 65 ans et plus (float64) - 92.86% manquants
+   - Région (object) - 0.0% manquants
+   - Région Code (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : ['Département Code', 'Département', 'Région', 'Région Code']
+📅 Colonnes temporelles détectées : ['Année']
+   📅 Période Année: 2011-01-01 à 2024-01-01
+
+================================================================================
+
+10. couvertures-vaccinales-des-adolescents-et-adultes-depuis-2011-france.csv
+--------------------------------------------------
+📊 Taille : 14 lignes × 17 colonnes
+💾 Taille fichier : 1.05 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - Année (int64) - 0.0% manquants
+   - HPV filles 1 dose à 15 ans (float64) - 0.0% manquants
+   - HPV filles 2 doses à 16 ans (float64) - 0.0% manquants
+   - HPV garçons 1 dose à 15 ans (float64) - 78.57% manquants
+   - HPV garçons 2 doses à 16 ans (float64) - 78.57% manquants
+   - Méningocoque C 10-14 ans (float64) - 21.43% manquants
+   - Méningocoque C 15-19 ans (float64) - 21.43% manquants
+   - Méningocoque C 20-24 ans (float64) - 92.86% manquants
+   - Grippe moins de 65 ans à risque (float64) - 35.71% manquants
+   - Grippe 65 ans et plus (float64) - 35.71% manquants
+   - Grippe 65-74 ans (float64) - 78.57% manquants
+   - Grippe 75 ans et plus (float64) - 78.57% manquants
+   - Covid-19 65 ans et plus (float64) - 92.86% manquants
+   - Grippe résidents en Ehpad (float64) - 100.0% manquants
+   - Grippe professionnels en Ehpad (float64) - 100.0% manquants
+   - Covid-19 résidents en Ehpad (float64) - 100.0% manquants
+   - Covid-19 professionnels en Ehpad (float64) - 100.0% manquants
+
+📍 Colonnes géographiques détectées : []
+📅 Colonnes temporelles détectées : ['Année']
+   📅 Période Année: 2011-01-01 à 2024-01-01
+
+================================================================================
+
+11. couvertures-vaccinales-des-adolescents-et-adultes-depuis-2011-region.csv
+--------------------------------------------------
+📊 Taille : 238 lignes × 19 colonnes
+💾 Taille fichier : 14.67 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - Année (int64) - 0.0% manquants
+   - Région Code (int64) - 0.0% manquants
+   - Région (object) - 0.0% manquants
+   - HPV filles 1 dose à 15 ans (float64) - 8.4% manquants
+   - HPV filles 2 doses à 16 ans (float64) - 8.4% manquants
+   - HPV garçons 1 dose à 15 ans (float64) - 78.57% manquants
+   - HPV garçons 2 doses à 16 ans (float64) - 78.57% manquants
+   - Méningocoque C 10-14 ans (float64) - 24.79% manquants
+   - Méningocoque C 15-19 ans (float64) - 24.79% manquants
+   - Méningocoque C 20-24 ans (float64) - 92.86% manquants
+   - Grippe moins de 65 ans à risque (float64) - 40.76% manquants
+   - Grippe 65 ans et plus (float64) - 40.76% manquants
+   - Grippe 65-74 ans (float64) - 79.83% manquants
+   - Grippe 75 ans et plus (float64) - 79.83% manquants
+   - Covid-19 65 ans et plus (float64) - 92.86% manquants
+   - Grippe résidents en Ehpad (float64) - 100.0% manquants
+   - Grippe professionnels en Ehpad (float64) - 100.0% manquants
+   - Covid-19 résidents en Ehpad (float64) - 100.0% manquants
+   - Covid-19 professionnels en Ehpad (float64) - 100.0% manquants
+
+📍 Colonnes géographiques détectées : ['Région Code', 'Région']
+📅 Colonnes temporelles détectées : ['Année']
+   📅 Période Année: 2011-01-01 à 2024-01-01
+
+================================================================================
+
+12. doses-actes-2021.csv
+--------------------------------------------------
+📊 Taille : 1076 lignes × 6 colonnes
+💾 Taille fichier : 59.09 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - campagne (object) - 0.0% manquants
+   - date (object) - 0.0% manquants
+   - jour (int64) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - groupe (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : []
+📅 Colonnes temporelles détectées : ['date', 'jour']
+   📅 Période date: 2020-01-01 à 2022-01-01
+
+================================================================================
+
+13. doses-actes-2022.csv
+--------------------------------------------------
+📊 Taille : 1056 lignes × 6 colonnes
+💾 Taille fichier : 58.08 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - campagne (object) - 0.0% manquants
+   - date (object) - 0.0% manquants
+   - jour (int64) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - groupe (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : []
+📅 Colonnes temporelles détectées : ['date', 'jour']
+   📅 Période date: 2021-01-01 à 2023-01-01
+
+================================================================================
+
+14. doses-actes-2023.csv
+--------------------------------------------------
+📊 Taille : 1076 lignes × 6 colonnes
+💾 Taille fichier : 60.28 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - campagne (object) - 0.0% manquants
+   - date (object) - 0.0% manquants
+   - jour (int64) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - groupe (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : []
+📅 Colonnes temporelles détectées : ['date', 'jour']
+   📅 Période date: 2022-01-01 à 2024-01-01
+
+================================================================================
+
+15. doses-actes-2024.csv
+--------------------------------------------------
+📊 Taille : 964 lignes × 6 colonnes
+💾 Taille fichier : 54.11 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - campagne (object) - 0.0% manquants
+   - date (object) - 0.0% manquants
+   - jour (int64) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - groupe (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : []
+📅 Colonnes temporelles détectées : ['date', 'jour']
+   📅 Période date: 2023-01-01 à 2025-01-01
+
+================================================================================
+
+16. grippe-passages-aux-urgences-et-actes-sos-medecins-departement.csv
+--------------------------------------------------
+📊 Taille : 157040 lignes × 10 colonnes
+💾 Taille fichier : 13056.94 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - 1er jour de la semaine (object) - 0.0% manquants
+   - Semaine (object) - 0.0% manquants
+   - Département Code (object) - 0.0% manquants
+   - Département (object) - 0.0% manquants
+   - Classe d'âge (object) - 0.0% manquants
+   - Taux de passages aux urgences pour grippe (float64) - 3.45% manquants
+   - Taux d'hospitalisations après passages aux urgences pour grippe (float64) - 4.68% manquants
+   - Taux d'actes médicaux SOS médecins pour grippe (float64) - 56.19% manquants
+   - Région (object) - 0.0% manquants
+   - Région Code (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : ['Département Code', 'Département', 'Région', 'Région Code']
+📅 Colonnes temporelles détectées : ['1er jour de la semaine', 'Semaine']
+   📅 Période 1er jour de la semaine: 2019-01-01 à 2025-01-01
+   📅 Période Semaine: 2020-01-01 à 2025-01-01
+
+================================================================================
+
+17. grippe-passages-aux-urgences-et-actes-sos-medecins-france.csv
+--------------------------------------------------
+📊 Taille : 1510 lignes × 6 colonnes
+💾 Taille fichier : 103.8 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - 1er jour de la semaine (object) - 0.0% manquants
+   - Semaine (object) - 0.0% manquants
+   - Classe d'âge (object) - 0.0% manquants
+   - Taux de passages aux urgences pour grippe (float64) - 0.0% manquants
+   - Taux d'hospitalisations après passages aux urgences pour grippe (float64) - 0.0% manquants
+   - Taux d'actes médicaux SOS médecins pour grippe (float64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : []
+📅 Colonnes temporelles détectées : ['1er jour de la semaine', 'Semaine']
+   📅 Période 1er jour de la semaine: 2019-01-01 à 2025-01-01
+   📅 Période Semaine: 2020-01-01 à 2025-01-01
+
+================================================================================
+
+18. grippe-passages-urgences-et-actes-sos-medecin_reg.csv
+--------------------------------------------------
+📊 Taille : 27180 lignes × 8 colonnes
+💾 Taille fichier : 2049.19 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - 1er jour de la semaine (object) - 0.0% manquants
+   - Semaine (object) - 0.0% manquants
+   - Région Code (int64) - 0.0% manquants
+   - Région (object) - 0.0% manquants
+   - Classe d'âge (object) - 0.0% manquants
+   - Taux de passages aux urgences pour grippe (float64) - 3.27% manquants
+   - Taux d'hospitalisations après passages aux urgences pour grippe (float64) - 3.3% manquants
+   - Taux d'actes médicaux SOS médecins pour grippe (float64) - 22.24% manquants
+
+📍 Colonnes géographiques détectées : ['Région Code', 'Région']
+📅 Colonnes temporelles détectées : ['1er jour de la semaine', 'Semaine']
+   📅 Période 1er jour de la semaine: 2019-01-01 à 2025-01-01
+   📅 Période Semaine: 2020-01-01 à 2025-01-01
+
+================================================================================
+
+19. campagne-2021.csv
+--------------------------------------------------
+📊 Taille : 5 lignes × 5 colonnes
+💾 Taille fichier : 0.25 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - campagne (object) - 0.0% manquants
+   - date (object) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+   - cible (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : []
+📅 Colonnes temporelles détectées : ['date']
+   📅 Période date: 2022-01-01 à 2022-01-01
+
+================================================================================
+
+20. campagne-2022.csv
+--------------------------------------------------
+📊 Taille : 5 lignes × 5 colonnes
+💾 Taille fichier : 0.25 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - campagne (object) - 0.0% manquants
+   - date (object) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+   - cible (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : []
+📅 Colonnes temporelles détectées : ['date']
+   📅 Période date: 2023-01-01 à 2023-01-01
+
+================================================================================
+
+21. campagne-2023.csv
+--------------------------------------------------
+📊 Taille : 5 lignes × 5 colonnes
+💾 Taille fichier : 0.26 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - campagne (object) - 0.0% manquants
+   - date (object) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+   - cible (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : []
+📅 Colonnes temporelles détectées : ['date']
+   📅 Période date: 2024-01-01 à 2024-01-01
+
+================================================================================
+
+22. campagne-2024.csv
+--------------------------------------------------
+📊 Taille : 5 lignes × 5 colonnes
+💾 Taille fichier : 0.26 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - campagne (object) - 0.0% manquants
+   - date (object) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+   - cible (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : []
+📅 Colonnes temporelles détectées : ['date']
+   📅 Période date: 2025-01-01 à 2025-01-01
+
+================================================================================
+
+23. couverture-2021.csv
+--------------------------------------------------
+📊 Taille : 52 lignes × 5 colonnes
+💾 Taille fichier : 2.83 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - region (object) - 0.0% manquants
+   - code (int64) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - groupe (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : ['region']
+📅 Colonnes temporelles détectées : []
+
+================================================================================
+
+24. couverture-2022.csv
+--------------------------------------------------
+📊 Taille : 52 lignes × 5 colonnes
+💾 Taille fichier : 2.84 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - region (object) - 0.0% manquants
+   - code (int64) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - groupe (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : ['region']
+📅 Colonnes temporelles détectées : []
+
+================================================================================
+
+25. couverture-2023.csv
+--------------------------------------------------
+📊 Taille : 52 lignes × 5 colonnes
+💾 Taille fichier : 2.89 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - region (object) - 0.0% manquants
+   - code (int64) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - groupe (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : ['region']
+📅 Colonnes temporelles détectées : []
+
+================================================================================
+
+26. couverture-2024 (3).csv
+--------------------------------------------------
+📊 Taille : 52 lignes × 5 colonnes
+💾 Taille fichier : 2.89 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - region (object) - 0.0% manquants
+   - code (int64) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - groupe (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : ['region']
+📅 Colonnes temporelles détectées : []
+
+================================================================================
+
+27. couvertures-vaccinales-des-adolescent-et-adultes-departement.csv
+--------------------------------------------------
+📊 Taille : 1414 lignes × 17 colonnes
+💾 Taille fichier : 108.66 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - Année (int64) - 0.0% manquants
+   - Département Code (object) - 0.0% manquants
+   - Département (object) - 0.0% manquants
+   - HPV filles 1 dose à 15 ans (float64) - 2.4% manquants
+   - HPV filles 2 doses à 16 ans (float64) - 2.4% manquants
+   - HPV garçons 1 dose à 15 ans (float64) - 78.78% manquants
+   - HPV garçons 2 doses à 16 ans (float64) - 78.78% manquants
+   - Méningocoque C 10-14 ans (float64) - 23.2% manquants
+   - Méningocoque C 15-19 ans (float64) - 25.25% manquants
+   - Méningocoque C 20-24 ans (float64) - 93.21% manquants
+   - Grippe moins de 65 ans à risque (float64) - 37.2% manquants
+   - Grippe 65 ans et plus (float64) - 37.2% manquants
+   - Grippe 65-74 ans (float64) - 79.0% manquants
+   - Grippe 75 ans et plus (float64) - 79.0% manquants
+   - Covid-19 65 ans et plus (float64) - 92.86% manquants
+   - Région (object) - 0.0% manquants
+   - Région Code (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : ['Département Code', 'Département', 'Région', 'Région Code']
+📅 Colonnes temporelles détectées : ['Année']
+   📅 Période Année: 2011-01-01 à 2024-01-01
+
+================================================================================
+
+28. couvertures-vaccinales-des-adolescents-et-adultes-depuis-2011-france.csv
+--------------------------------------------------
+📊 Taille : 14 lignes × 17 colonnes
+💾 Taille fichier : 1.05 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - Année (int64) - 0.0% manquants
+   - HPV filles 1 dose à 15 ans (float64) - 0.0% manquants
+   - HPV filles 2 doses à 16 ans (float64) - 0.0% manquants
+   - HPV garçons 1 dose à 15 ans (float64) - 78.57% manquants
+   - HPV garçons 2 doses à 16 ans (float64) - 78.57% manquants
+   - Méningocoque C 10-14 ans (float64) - 21.43% manquants
+   - Méningocoque C 15-19 ans (float64) - 21.43% manquants
+   - Méningocoque C 20-24 ans (float64) - 92.86% manquants
+   - Grippe moins de 65 ans à risque (float64) - 35.71% manquants
+   - Grippe 65 ans et plus (float64) - 35.71% manquants
+   - Grippe 65-74 ans (float64) - 78.57% manquants
+   - Grippe 75 ans et plus (float64) - 78.57% manquants
+   - Covid-19 65 ans et plus (float64) - 92.86% manquants
+   - Grippe résidents en Ehpad (float64) - 100.0% manquants
+   - Grippe professionnels en Ehpad (float64) - 100.0% manquants
+   - Covid-19 résidents en Ehpad (float64) - 100.0% manquants
+   - Covid-19 professionnels en Ehpad (float64) - 100.0% manquants
+
+📍 Colonnes géographiques détectées : []
+📅 Colonnes temporelles détectées : ['Année']
+   📅 Période Année: 2011-01-01 à 2024-01-01
+
+================================================================================
+
+29. couvertures-vaccinales-des-adolescents-et-adultes-depuis-2011-region.csv
+--------------------------------------------------
+📊 Taille : 238 lignes × 19 colonnes
+💾 Taille fichier : 14.67 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - Année (int64) - 0.0% manquants
+   - Région Code (int64) - 0.0% manquants
+   - Région (object) - 0.0% manquants
+   - HPV filles 1 dose à 15 ans (float64) - 8.4% manquants
+   - HPV filles 2 doses à 16 ans (float64) - 8.4% manquants
+   - HPV garçons 1 dose à 15 ans (float64) - 78.57% manquants
+   - HPV garçons 2 doses à 16 ans (float64) - 78.57% manquants
+   - Méningocoque C 10-14 ans (float64) - 24.79% manquants
+   - Méningocoque C 15-19 ans (float64) - 24.79% manquants
+   - Méningocoque C 20-24 ans (float64) - 92.86% manquants
+   - Grippe moins de 65 ans à risque (float64) - 40.76% manquants
+   - Grippe 65 ans et plus (float64) - 40.76% manquants
+   - Grippe 65-74 ans (float64) - 79.83% manquants
+   - Grippe 75 ans et plus (float64) - 79.83% manquants
+   - Covid-19 65 ans et plus (float64) - 92.86% manquants
+   - Grippe résidents en Ehpad (float64) - 100.0% manquants
+   - Grippe professionnels en Ehpad (float64) - 100.0% manquants
+   - Covid-19 résidents en Ehpad (float64) - 100.0% manquants
+   - Covid-19 professionnels en Ehpad (float64) - 100.0% manquants
+
+📍 Colonnes géographiques détectées : ['Région Code', 'Région']
+📅 Colonnes temporelles détectées : ['Année']
+   📅 Période Année: 2011-01-01 à 2024-01-01
+
+================================================================================
+
+30. doses-actes-2021.csv
+--------------------------------------------------
+📊 Taille : 1076 lignes × 6 colonnes
+💾 Taille fichier : 59.09 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - campagne (object) - 0.0% manquants
+   - date (object) - 0.0% manquants
+   - jour (int64) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - groupe (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : []
+📅 Colonnes temporelles détectées : ['date', 'jour']
+   📅 Période date: 2020-01-01 à 2022-01-01
+
+================================================================================
+
+31. doses-actes-2022.csv
+--------------------------------------------------
+📊 Taille : 1056 lignes × 6 colonnes
+💾 Taille fichier : 58.08 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - campagne (object) - 0.0% manquants
+   - date (object) - 0.0% manquants
+   - jour (int64) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - groupe (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : []
+📅 Colonnes temporelles détectées : ['date', 'jour']
+   📅 Période date: 2021-01-01 à 2023-01-01
+
+================================================================================
+
+32. doses-actes-2023.csv
+--------------------------------------------------
+📊 Taille : 1076 lignes × 6 colonnes
+💾 Taille fichier : 60.28 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - campagne (object) - 0.0% manquants
+   - date (object) - 0.0% manquants
+   - jour (int64) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - groupe (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : []
+📅 Colonnes temporelles détectées : ['date', 'jour']
+   📅 Période date: 2022-01-01 à 2024-01-01
+
+================================================================================
+
+33. doses-actes-2024.csv
+--------------------------------------------------
+📊 Taille : 964 lignes × 6 colonnes
+💾 Taille fichier : 54.11 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - campagne (object) - 0.0% manquants
+   - date (object) - 0.0% manquants
+   - jour (int64) - 0.0% manquants
+   - variable (object) - 0.0% manquants
+   - groupe (object) - 0.0% manquants
+   - valeur (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : []
+📅 Colonnes temporelles détectées : ['date', 'jour']
+   📅 Période date: 2023-01-01 à 2025-01-01
+
+================================================================================
+
+34. grippe-passages-aux-urgences-et-actes-sos-medecins-departement.csv
+--------------------------------------------------
+📊 Taille : 157040 lignes × 10 colonnes
+💾 Taille fichier : 13056.94 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - 1er jour de la semaine (object) - 0.0% manquants
+   - Semaine (object) - 0.0% manquants
+   - Département Code (object) - 0.0% manquants
+   - Département (object) - 0.0% manquants
+   - Classe d'âge (object) - 0.0% manquants
+   - Taux de passages aux urgences pour grippe (float64) - 3.45% manquants
+   - Taux d'hospitalisations après passages aux urgences pour grippe (float64) - 4.68% manquants
+   - Taux d'actes médicaux SOS médecins pour grippe (float64) - 56.19% manquants
+   - Région (object) - 0.0% manquants
+   - Région Code (int64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : ['Département Code', 'Département', 'Région', 'Région Code']
+📅 Colonnes temporelles détectées : ['1er jour de la semaine', 'Semaine']
+   📅 Période 1er jour de la semaine: 2019-01-01 à 2025-01-01
+   📅 Période Semaine: 2020-01-01 à 2025-01-01
+
+================================================================================
+
+35. grippe-passages-aux-urgences-et-actes-sos-medecins-france.csv
+--------------------------------------------------
+📊 Taille : 1510 lignes × 6 colonnes
+💾 Taille fichier : 103.8 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - 1er jour de la semaine (object) - 0.0% manquants
+   - Semaine (object) - 0.0% manquants
+   - Classe d'âge (object) - 0.0% manquants
+   - Taux de passages aux urgences pour grippe (float64) - 0.0% manquants
+   - Taux d'hospitalisations après passages aux urgences pour grippe (float64) - 0.0% manquants
+   - Taux d'actes médicaux SOS médecins pour grippe (float64) - 0.0% manquants
+
+📍 Colonnes géographiques détectées : []
+📅 Colonnes temporelles détectées : ['1er jour de la semaine', 'Semaine']
+   📅 Période 1er jour de la semaine: 2019-01-01 à 2025-01-01
+   📅 Période Semaine: 2020-01-01 à 2025-01-01
+
+================================================================================
+
+36. grippe-passages-urgences-et-actes-sos-medecin_reg.csv
+--------------------------------------------------
+📊 Taille : 27180 lignes × 8 colonnes
+💾 Taille fichier : 2049.19 Ko
+🔁 Lignes dupliquées : 0
+
+📋 COLONNES :
+   - 1er jour de la semaine (object) - 0.0% manquants
+   - Semaine (object) - 0.0% manquants
+   - Région Code (int64) - 0.0% manquants
+   - Région (object) - 0.0% manquants
+   - Classe d'âge (object) - 0.0% manquants
+   - Taux de passages aux urgences pour grippe (float64) - 3.27% manquants
+   - Taux d'hospitalisations après passages aux urgences pour grippe (float64) - 3.3% manquants
+   - Taux d'actes médicaux SOS médecins pour grippe (float64) - 22.24% manquants
+
+📍 Colonnes géographiques détectées : ['Région Code', 'Région']
+📅 Colonnes temporelles détectées : ['1er jour de la semaine', 'Semaine']
+   📅 Période 1er jour de la semaine: 2019-01-01 à 2025-01-01
+   📅 Période Semaine: 2020-01-01 à 2025-01-01
+
+================================================================================
+

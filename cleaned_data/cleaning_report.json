@@ -1,0 +1,103 @@
+{
+  "timestamp": "2025-10-21 16:12:25",
+  "datasets": {
+    "vaccination": {
+      "shape": [
+        1414,
+        15
+      ],
+      "columns": [
+        "annee",
+        "departement_code",
+        "departement",
+        "hpv_filles_1_dose_à_15_ans",
+        "hpv_filles_2_doses_à_16_ans",
+        "hpv_garçons_1_dose_à_15_ans",
+        "hpv_garçons_2_doses_à_16_ans",
+        "meningocoque_c_10-14_ans",
+        "meningocoque_c_15-19_ans",
+        "grippe_moins_de_65_ans_à_risque",
+        "grippe_65_ans_et_plus",
+        "grippe_65-74_ans",
+        "grippe_75_ans_et_plus",
+        "region",
+        "region_code"
+      ],
+      "memory_mb": 0.41
+    },
+    "emergency": {
+      "shape": [
+        157040,
+        13
+      ],
+      "columns": [
+        "1er_jour_de_la_semaine",
+        "semaine",
+        "departement_code",
+        "departement",
+        "classe_d'âge",
+        "taux_de_passages_aux_urgences_pour_grippe",
+        "taux_d'hospitalisations_apres_passages_aux_urgences_pour_grippe",
+        "taux_d'actes_medicaux_sos_medecins_pour_grippe",
+        "region",
+        "region_code",
+        "date",
+        "annee",
+        "mois"
+      ],
+      "memory_mb": 60.42
+    },
+    "iqvia": {
+      "shape": [
+        4172,
+        7
+      ],
+      "columns": [
+        "campagne",
+        "date",
+        "jour",
+        "variable",
+        "groupe",
+        "valeur",
+        "annee"
+      ]
+    },
+    "merged": {
+      "shape": [
+        157040,
+        29
+      ],
+      "columns": [
+        "1er_jour_de_la_semaine",
+        "semaine",
+        "departement_code_urg",
+        "departement_urg",
+        "classe_d'âge",
+        "taux_de_passages_aux_urgences_pour_grippe",
+        "taux_d'hospitalisations_apres_passages_aux_urgences_pour_grippe",
+        "taux_d'actes_medicaux_sos_medecins_pour_grippe",
+        "region_urg",
+        "region_code_urg",
+        "date",
+        "annee_urg",
+        "mois",
+        "merge_key",
+        "annee_vacc",
+        "departement_code_vacc",
+        "departement_vacc",
+        "hpv_filles_1_dose_à_15_ans",
+        "hpv_filles_2_doses_à_16_ans",
+        "hpv_garçons_1_dose_à_15_ans",
+        "hpv_garçons_2_doses_à_16_ans",
+        "meningocoque_c_10-14_ans",
+        "meningocoque_c_15-19_ans",
+        "grippe_moins_de_65_ans_à_risque",
+        "grippe_65_ans_et_plus",
+        "grippe_65-74_ans",
+        "grippe_75_ans_et_plus",
+        "region_vacc",
+        "region_code_vacc"
+      ]
+    }
+  }
+}

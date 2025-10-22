@@ -1,0 +1,117 @@
+{
+  "timestamp": "2025-10-21 16:20:13",
+  "datasets_available": {
+    "detailed": {
+      "shape": [
+        157040,
+        30
+      ],
+      "columns": [
+        "1er_jour_de_la_semaine",
+        "semaine",
+        "departement_code",
+        "departement",
+        "classe_d'âge",
+        "taux_de_passages_aux_urgences_pour_grippe",
+        "taux_d'hospitalisations_apres_passages_aux_urgences_pour_grippe",
+        "taux_d'actes_medicaux_sos_medecins_pour_grippe",
+        "region",
+        "region_code",
+        "date",
+        "annee",
+        "mois",
+        "saison",
+        "merge_key",
+        "annee_vacc",
+        "departement_code_vacc",
+        "departement_vacc",
+        "hpv_filles_1_dose_à_15_ans",
+        "hpv_filles_2_doses_à_16_ans",
+        "hpv_garçons_1_dose_à_15_ans",
+        "hpv_garçons_2_doses_à_16_ans",
+        "meningocoque_c_10-14_ans",
+        "meningocoque_c_15-19_ans",
+        "grippe_moins_de_65_ans_à_risque",
+        "grippe_65_ans_et_plus",
+        "grippe_65-74_ans",
+        "grippe_75_ans_et_plus",
+        "region_vacc",
+        "region_code_vacc"
+      ],
+      "size_mb": 125.27
+    },
+    "monthly": {
+      "shape": [
+        7384,
+        20
+      ],
+      "columns": [
+        "departement_code",
+        "departement",
+        "annee",
+        "mois",
+        "region",
+        "region_code",
+        "taux_de_passages_aux_urgences_pour_grippe",
+        "departement_vacc",
+        "hpv_filles_1_dose_à_15_ans",
+        "hpv_filles_2_doses_à_16_ans",
+        "hpv_garçons_1_dose_à_15_ans",
+        "hpv_garçons_2_doses_à_16_ans",
+        "meningocoque_c_10-14_ans",
+        "meningocoque_c_15-19_ans",
+        "grippe_moins_de_65_ans_à_risque",
+        "grippe_65_ans_et_plus",
+        "grippe_65-74_ans",
+        "grippe_75_ans_et_plus",
+        "region_vacc",
+        "region_code_vacc"
+      ],
+      "size_mb": 3.32
+    },
+    "annual": {
+      "shape": [
+        728,
+        19
+      ],
+      "columns": [
+        "departement_code",
+        "departement_x",
+        "annee",
+        "region_x",
+        "region_code_x",
+        "taux_de_passages_aux_urgences_pour_grippe",
+        "departement_y",
+        "hpv_filles_1_dose_à_15_ans",
+        "hpv_filles_2_doses_à_16_ans",
+        "hpv_garçons_1_dose_à_15_ans",
+        "hpv_garçons_2_doses_à_16_ans",
+        "meningocoque_c_10-14_ans",
+        "meningocoque_c_15-19_ans",
+        "grippe_moins_de_65_ans_à_risque",
+        "grippe_65_ans_et_plus",
+        "grippe_65-74_ans",
+        "grippe_75_ans_et_plus",
+        "region_y",
+        "region_code_y"
+      ],
+      "size_mb": 0.32
+    }
+  },
+  "column_mapping": {
+    "departement_code": "departement_code",
+    "region": "region",
+    "annee": "annee",
+    "taux_urgences": "taux_de_passages_aux_urgences_pour_grippe",
+    "taux_hospitalisations": "Trouver colonne hospitalisations",
+    "taux_sos_medecins": "Trouver colonne SOS médecins"
+  },
+  "recommendations": {
+    "primary_dataset": "merged_monthly_dashboard.csv",
+    "reasons": [
+      "Meilleur équilibre performance/détail",
+      "Structure stable pour le dashboard",
+      "Noms de colonnes standardisés"
+    ]
+  }
+}
